@@ -1,0 +1,23 @@
+# raw and large intermediate data (re-created by steps 1-3)
+data/raw/
+data/external/
+data/processed/awards.parquet
+data/processed/awards.csv.gz
+data/processed/awards_analysis.parquet
+data/processed/awards_analysis.csv.gz
+# LaTeX build files
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.log
+manuscript/*.out
+manuscript/*.synctex.gz
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+# logs, caches, editors
+step1_log.txt
+__pycache__/
+.DS_Store
+figures/*.dot
+# private planning documents
+*.docx

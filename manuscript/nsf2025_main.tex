@@ -1,0 +1,195 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{setspace}
+\usepackage[numbers,sort&compress,super]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{lineno}
+\usepackage{pdfpages}
+\graphicspath{{../figures/}}
+\onehalfspacing
+\ifdefined\PREPRINT\else\linenumbers\fi
+
+\title{Collaborative Embeddedness and Institutional Survival under the 2025 NSF Funding Contraction}
+\author{Moses Boudourides\\[2pt]
+\small Northwestern University, School of Professional Studies\\
+\small \texttt{Moses.Boudourides@northwestern.edu}}
+\date{\ifdefined\PREPRINT\small Preprint, December 2026. Not peer reviewed.\fi}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent In fiscal year 2025 the National Science Foundation made about a fifth fewer awards than in the previous year. Using every NSF award from 2011 to 2025, with multi-institution projects reconstructed as hyperedges on institutions, I examine which institutions absorbed the contraction. Funding did not become more concentrated among the most funded institutions, but 16\% fewer academic institutions received any award than the 2013--2024 trend predicts. Active institutions outside the R1 tier were 7 to 14 percentage points less likely than R1 institutions to remain funded, and award counts at academic institutions outside the two research-intensive tiers fell by about a fifth relative to R1 universities. Institutions with recurring collaborators were more likely to remain funded, and institutions in EPSCoR jurisdictions lost less. Collaboration across tiers did not become more segregated. The contraction worked mainly by excluding peripheral institutions, and embeddedness in collaboration networks shaped which of them stayed in.
+\end{abstract}
+
+% ---------------------------------------------------------------- Introduction
+Federal research funding in the United States is distributed through competitions that run every year, and the institutions that take part in them form a stable but unequal population. A few hundred research universities receive most of the money, while a long tail of teaching-oriented colleges, minority-serving institutions and nonprofit organizations hold a small number of awards each. Cumulative advantage in this system is well documented: early success raises the chance of later success for individual scientists\cite{merton1968,bol2018}, and multi-institution teams have grown in number and become stratified by the standing of the universities involved\cite{wuchty2007,jones2008}. Much less is known about what happens to this population when the total volume of funding falls abruptly, because sharp contractions of federal science funding have been rare.
+
+Fiscal year (FY) 2025 provides such a case. Between October 2024 and September 2025 the National Science Foundation (NSF) made 8,035 new awards, against 10,290 in FY2024 and between 9,500 and 10,900 in every year since 2011; counts restricted to new research projects show a fall of the same order\cite{mervis2025,zhang2026}. The contraction coincided with a change in agency priorities that led to the termination of more than 1,600 active NSF awards, most of them in education and the social sciences and among them two-thirds of the awards of the Louis Stokes Alliances for Minority Participation\cite{barros2026}, alongside thousands of terminated grants at the National Institutes of Health\cite{liu2025,oliveira2026}, and with a sharp reduction in new awards that used the language of diversity, equity and broadening participation\cite{mehta2025,kiang2026}. A contraction of this size raises a distributional question that matters beyond the year in which it happened: which institutions absorbed it? Early studies of the 2025 cuts describe the terminated grants and the investigators who held them\cite{liu2025,oliveira2026,barros2026}. The study closest to the present one follows new NSF projects and the principal investigators without recent NSF funding, and finds that newcomers and institutions below the R2 tier lost most when the contraction deepened in FY2026\cite{zhang2026}. Here the unit of analysis is the institution, and the setting is the network of collaborations through which institutions obtain funding.
+
+Two answers are plausible on prior grounds. If reviewers and programme officers protect the strongest applicants when money is short, the contraction should concentrate funding among the institutions that already hold most of it, in line with the cumulative advantage documented for individuals\cite{merton1968,bol2018}. If instead the contraction removes the marginal awards that an institution holds, its main effect should be on the extensive margin, that is, on whether an institution receives any award at all, and the institutions most exposed would be those that hold few awards to begin with. Research on interorganizational networks suggests a further mechanism. Organizations embedded in recurring relationships gain information, reputation and partners that help them through shocks\cite{granovetter1985,uzzi1997,powell1996,gulati1999}. In science funding, an institution that collaborates repeatedly with the same partners can join their proposals, and its staff are known to the programmes that fund them. Embeddedness of this kind could protect an institution when funding contracts, independently of its size or tier.
+
+I study these questions with all NSF awards made between FY2011 and FY2025, 152,453 awards in total, harvested from the NSF Award Search interface. NSF issues a separate award to each institution that takes part in a collaborative project, and I reconstruct these projects as hyperedges, that is, as sets of institutions funded together\cite{battiston2020}. This yields a temporal hypergraph of 127,473 projects, 11,285 of which involve more than one institution. Linking institutions to the Integrated Postsecondary Education Data System (IPEDS) places each of them in a Carnegie tier, identifies minority-serving institutions, and locates them in or outside the jurisdictions of the Established Program to Stimulate Competitive Research (EPSCoR). Because the 2025 cuts targeted particular topics, every comparison controls for directorate and for topic exposure, measured with keyword flags that I validate against the official list of terminated awards and with a topic model of the award abstracts.
+
+The results favour the extensive-margin account over the concentration account. The shares of awards and dollars held by the ten and the fifty most funded institutions stayed on their long-run trends in 2025, whereas the number of funded institutions fell far below trend, and the institutions that dropped out were concentrated outside the R1 tier. Embeddedness mattered: among institutions that had been active in the preceding years, those with recurring collaborators were more likely to remain funded in 2025 than in earlier years. Institutions in EPSCoR jurisdictions, whose programme is protected by statute, lost less than others. The composition of collaborations across tiers, by contrast, did not change. I discuss what these patterns imply, and what they cannot establish, at the end of the paper.
+
+% ---------------------------------------------------------------- Results
+\section*{Results}
+
+\subsection*{The contraction operated on the extensive margin}
+
+The first question is whether FY2025 concentrated funding. Across the 13 fiscal years from 2013 to 2025, the ten institutions with the most award dollars held between 15\% and 29\% of the total, and the fifty largest between 46\% and 58\%. Both shares declined slowly over the period. In FY2025 the top-ten share of dollars was 15.3\% and the top-fifty share 46.7\%, within the prediction intervals of linear trends fitted on 2013--2024 ($p=0.65$ and $p=0.83$), and the same holds for shares of award counts ($p>0.4$). No measure of concentration at the top of the distribution departs from its trend.
+
+The number of institutions that received any award did. In FY2025, 1,109 institutions held at least one award, against 1,380 predicted by the 2013--2024 trend ($t=-6.10$, $p=0.0001$). To separate exit from the entry of new institutions, I follow a fixed population: the 1,350 academic institutions that received at least one award between FY2013 and FY2024. In FY2025, 589 of them were funded, against 701 predicted by the trend ($t=-5.11$, $p=0.0005$; Fig.~\ref{fig:funded}). This is a shortfall of 16\%, larger than in any earlier year: in placebo tests that treat each year from 2017 to 2024 as the shock year and fit the trend on the years before it, no year deviates as far as 2025. The fall is also present when only awards made between February and September, the months after the change in priorities, are counted in every year (1,023 funded institutions against 1,267 predicted, $p=0.0004$), and the fixed-population shortfall holds when the trend is fitted from FY2011 rather than FY2013 (590 funded against 692 predicted, $p=0.002$).
+
+Over this fixed population, inequality in award counts rose: the Gini coefficient was 0.010 above its trend in FY2025 ($p=0.03$), as expected when institutions with one or two awards drop to zero. This increase, however, is sensitive to the baseline and is no longer significant when the trend starts in FY2011 ($p=0.18$), and inequality in dollars did not change ($p=0.32$). The robust finding is the fall in the number of funded institutions, not a redistribution of money towards the top.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\linewidth]{fig1_funded_institutions.pdf}
+\caption{\textbf{Academic institutions funded by NSF, FY2013--2025.} Academic institutions receiving at least one NSF award per fiscal year, among the 1,350 academic institutions funded at least once in FY2013--2024. The dashed line is the linear trend fitted on FY2013--2024; the bar marks its 95\% prediction interval for FY2025. Observed 589, predicted 701 ($t=-5.11$).}
+\label{fig:funded}
+\end{figure}
+
+\subsection*{Losses fell on institutions outside the research-intensive tiers}
+
+Award counts fell between FY2024 and FY2025 in every tier, by 20\% at R1 universities, 23\% at R2 universities, 29\% at other academic institutions and 28\% at non-academic organizations. These raw changes mix differences between tiers with differences between directorates, which were cut by very different amounts (education by 40\%, the social sciences by 33\%, engineering by 11\%). I therefore estimate Poisson pseudo-maximum-likelihood models\cite{santos2006,correia2020} of award counts and dollars in a panel of 1,350 academic institutions, nine directorates and 13 fiscal years, with fixed effects for each institution--directorate pair and for each directorate--year, so that every comparison is between institutions within the same directorate and year.
+
+An event study shows why a simple before-and-after comparison would mislead (Fig.~\ref{fig:event}). From 2013 to about 2022, R2 and other academic institutions gained on R1 institutions year after year; relative to 2024, their award counts in 2013 were 23\% and 34\% lower. A model that ignores these trends attributes a gain to R2 universities in 2025. Once tier-specific linear trends are included, other academic institutions show a loss of 0.25 log points relative to R1 institutions in FY2025 (s.e.\ 0.059, $p=2\times10^{-5}$), a fall of about 22\% in award counts, which matches the event-study coefficient for 2025 against 2024 ($-0.25$, s.e.\ 0.065, $p=9\times10^{-5}$). The corresponding estimate for R2 universities is small and not significant ($-0.07$, $p=0.13$), and no tier difference appears in dollars (Table~\ref{tab:main}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\linewidth]{fig2_event_study.pdf}
+\caption{\textbf{Award counts by tier relative to R1 universities.} Event study of award counts in an institution~$\times$~directorate~$\times$~fiscal-year panel (Poisson pseudo-maximum likelihood with institution--directorate and directorate--year fixed effects, standard errors clustered by institution). Points are fiscal-year coefficients for R2 and other academic institutions relative to R1, with FY2024 as reference; bars are 95\% confidence intervals. Other academic institutions, FY2025: $-0.252$ (s.e.\ 0.065).}
+\label{fig:event}
+\end{figure}
+
+Three other attributes of institutions matter. Institutions in EPSCoR jurisdictions received 0.28 log points more awards (s.e.\ 0.038) and 0.38 log points more dollars (s.e.\ 0.081) in FY2025 than comparable institutions elsewhere, in every specification. Exposure to the terminations predicted losses: an increase of one standard deviation in the share of an institution's FY2021--2024 awards that NSF later terminated lowered its FY2025 award count by 0.175 log points (s.e.\ 0.037, $p=2\times10^{-6}$). Institutions whose FY2021--2024 topic mix leaned towards topics that grew, or shrank less, nationally in 2025 also fared better (0.167 per standard deviation, s.e.\ 0.045), although controlling for topic exposure leaves the tier differences almost unchanged. Minority-serving status had no separate effect once tier, EPSCoR and exposure were controlled ($p=0.40$).
+
+The panel describes how many awards an institution received; the extensive margin concerns whether it received any. Among the institutions that had at least one project in the preceding five fiscal years, the probability of being funded fell more between the earlier years and FY2025 for every tier outside R1, in a linear probability model with fiscal-year fixed effects: by 7.2 percentage points more for R2 universities ($p=0.013$), 13.9 points for other academic institutions ($p=0.001$) and 11.9 points for non-academic organizations ($p=0.008$). The losses of other academic and non-academic institutions hold with history windows of three and seven years, whereas the R2 difference is not significant with a seven-year window (Fig.~\ref{fig:embed}b).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Main estimates for FY2025.} Columns 1--2: Poisson pseudo-maximum-likelihood models of award counts and dollars in an institution~$\times$~directorate~$\times$~fiscal-year panel, FY2013--2025, with institution--directorate and directorate--year fixed effects and tier-specific linear trends (64,818 observations, 1,350 academic institutions). Column 3: linear probability model of being funded among institutions active in the preceding five fiscal years, FY2017--2025, with fiscal-year fixed effects (29,919 institution-years). All coefficients are interactions with FY2025; reference tier R1. Exposures are standardized. Standard errors clustered by institution in parentheses.}
+\label{tab:main}
+\small
+\begin{tabular}{lccc}
+\toprule
+ & (1) Awards & (2) Dollars & (3) Funded \\
+\midrule
+R2 & $-0.072$ (0.047) & $-0.123$ (0.119) & $-0.072$ (0.029)$^{*}$ \\
+Other academic & $-0.252$ (0.059)$^{***}$ & $-0.064$ (0.106) & $-0.139$ (0.043)$^{**}$ \\
+Non-academic & & & $-0.119$ (0.045)$^{**}$ \\
+EPSCoR & $0.284$ (0.038)$^{***}$ & $0.380$ (0.081)$^{***}$ & $0.007$ (0.017) \\
+Minority-serving & $-0.032$ (0.038) & $-0.021$ (0.096) & $-0.029$ (0.027) \\
+Termination exposure & $-0.175$ (0.037)$^{***}$ & $-0.123$ (0.052)$^{*}$ & \\
+Topic exposure & $0.167$ (0.045)$^{***}$ & $0.193$ (0.077)$^{*}$ & \\
+Priority-sensitive share & $0.098$ (0.055) & $0.086$ (0.109) & \\
+Strong-tie partners (log) & & & $0.056$ (0.017)$^{**}$ \\
+Prior projects (log) & & & $-0.033$ (0.013)$^{*}$ \\
+\bottomrule
+\multicolumn{4}{l}{\footnotesize $^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$.}
+\end{tabular}
+\end{table}
+
+\subsection*{Recurring collaboration protected institutions}
+
+If embeddedness protects institutions, those with recurring collaborators should have been more likely to remain funded in 2025 than in earlier years, holding their size constant. I measure embeddedness as the number of an institution's strong-tie partners, institutions with which it shared at least two funded projects in the preceding five years, and add its interaction with FY2025 to the linear probability model. Each log unit of strong-tie partners raised the probability of being funded in FY2025 by 5.6 percentage points more than in earlier years (s.e.\ 1.7, $p=0.001$; Table~\ref{tab:main}), while the protective value of the number of prior projects declined slightly. The estimate is larger with a seven-year window (6.7 points, $p=0.0002$) and smaller and imprecise with a three-year window (2.9 points, $p=0.10$), where two joint projects in three years are rare (Fig.~\ref{fig:embed}a).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig3_embeddedness.pdf}
+\caption{\textbf{Embeddedness and tier in the probability of remaining funded.} FY2025 interactions in a linear probability model of being funded among institutions active in the preceding history window (FY2017--2025, fiscal-year fixed effects, standard errors clustered by institution), for windows of 3, 5 and 7 years. \textbf{a}, Log number of strong-tie partners (at least two joint projects in the window). \textbf{b}, Tier indicators relative to R1. Bars are 95\% confidence intervals. Five-year window, strong ties: 0.056 ($p=0.001$).}
+\label{fig:embed}
+\end{figure}
+
+Protection operated at the level of institutions rather than collaborations. In a relational hyperevent model\cite{butts2008,lerner2020,lerner2023} that compares the 7,894 multi-institution projects funded between FY2016 and FY2025 with random sets of institutions of the same size, the share of member pairs with a prior joint project is a strong predictor of which groups are funded (coefficient 2.19, s.e.\ 0.25), but this association did not change in FY2025 ($0.43$, s.e.\ 0.83, $p=0.60$), with any of the three history windows. The share of funded collaborations that repeated an earlier group rose from 22\% in FY2024 to 26\% in FY2025, continuing an increase visible since FY2022. Repeated collaboration helped institutions stay in the pool of funded organizations without changing how funded groups were composed.
+
+\subsection*{Collaboration across tiers did not become more segregated}
+
+The last question is whether collaboration became more segregated by tier. I project the collaboration hypergraph onto its tiers, so that each tier is a node and each hyperedge of size $k$ contributes $1/(k-1)$ to every pair of its members (Fig.~\ref{fig:quotient}), and compute the weighted categorical assortativity\cite{newman2003} of this quotient. Tier assortativity is positive in every year and far above its value in degree-preserving randomizations\cite{strona2014,carstens2015} ($z>4$), but it does not trend in one direction: it fell from 0.45 in FY2013 to 0.07 in FY2022 and rose to 0.22 in FY2024 (Supplementary Fig.~S1). In FY2025 it was 0.15, within the range of earlier years, and its deviation from the 2013--2024 trend is not significant ($p>0.19$ for the four-tier and the R1 versus non-R1 measures and for their null-model $z$-scores). The share of collaboration weight that crosses tiers was 38.5\% in FY2025 against 39.2\% in FY2024. Funded collaborations in 2025 were fewer, but they joined the tiers in the same proportions as before.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.49\linewidth]{fig4a_quotient_2021_2024.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{fig4b_quotient_2025.pdf}
+\caption{\textbf{Tier quotient of the collaboration hypergraph.} \textbf{a}, Pooled FY2021--2024 (3,793 hyperedges). \textbf{b}, FY2025 (740 hyperedges). Nodes are tiers, with area proportional to the number of institutions of the tier that took part in at least one collaborative project; edge widths and red labels give the share of collaboration weight between (or, as loops, within) tiers, each hyperedge of size $k$ contributing $1/(k-1)$ per member pair. Weighted tier assortativity: $r=0.121$ in FY2021--2024 and $r=0.148$ in FY2025.}
+\label{fig:quotient}
+\end{figure}
+
+% ---------------------------------------------------------------- Discussion
+\section*{Discussion}
+
+The FY2025 contraction of NSF funding did not reallocate money towards the institutions that already held most of it. The shares of the largest institutions stayed on their trends, and inequality in dollars across the fixed population of academic institutions did not change. What changed was participation. About one in six academic institutions that would have been funded on the earlier trend received no award, and these institutions were drawn disproportionately from outside the R1 tier. Cumulative advantage, which is usually documented as the growth of the largest units\cite{merton1968,bol2018}, appears here in a different form: in a contraction, the units with the fewest awards are the ones most likely to lose all of them.
+
+Embeddedness in collaboration networks moderated this exclusion. The finding is consistent with a long line of work on interorganizational networks, in which recurring ties give organizations access to partners and information when conditions worsen\cite{granovetter1985,uzzi1997,powell1996,gulati1999}. In the funding system, the mechanism need not involve any preference of reviewers for familiar teams: the hyperevent model shows that the advantage of repeated groups did not increase in 2025. More plausibly, institutions with several recurring partners had more opportunities to appear on a funded proposal, so that the loss of one route to funding was offset by another. This interpretation is an elaboration of the established argument rather than a new one, and the data cannot distinguish it from alternatives in which embedded institutions also wrote more or stronger proposals.
+
+Two results qualify the picture of an unprotected periphery. Institutions in EPSCoR jurisdictions lost less than comparable institutions elsewhere, which fits a programme whose eligibility and funding are protected by statute through FY2027. The protection concerns new awards: among the awards of the Louis Stokes Alliances for Minority Participation, those in EPSCoR jurisdictions were terminated at about the same rate as the others\cite{barros2026}. Minority-serving status had no effect of its own once tier and exposure were controlled, although minority-serving institutions are concentrated in the tiers that lost most. And collaboration across tiers kept its structure. Institutions that stayed in continued to work with partners of other tiers as before, so the contraction reduced the number of peripheral institutions in collaborative science without isolating those that remained.
+
+Several limitations apply. NSF does not publish declined proposals by institution, so success rates cannot be computed and the analysis measures outcomes in awards and dollars; part of the exit of peripheral institutions may reflect fewer submissions rather than lower success. Dollars are intended award totals. Minority-serving status beyond historically Black and tribal colleges is approximated from enrolment shares. FY2025 is a single shock year, so inference rests on deviations from trends and on placebo years rather than on a control group, and the placebo tests cannot reach significance levels below about 0.1 with eight earlier years. Part of the fall in priority-sensitive language may reflect rewording of abstracts rather than a change of topics, as has been documented for NIH awards\cite{mehta2025,xie2026}, which is why topic exposure is measured on awards made before 2025. Whether the exits of 2025 persist is the question that later years of data can answer. The first evidence for FY2026, a further fall of about 30\% in new NSF research projects with the largest losses below the R2 tier\cite{zhang2026}, suggests that they may.
+
+% ---------------------------------------------------------------- Methods
+\section*{Methods}
+
+\subsection*{Awards}
+I retrieved all NSF awards with award dates between 1 October 2010 and 30 September 2025 (FY2011--FY2025) from the NSF Award Search application programming interface, one calendar month per query, because the bulk download files were inaccessible at the time of collection. Each record carries the award identifier, award and start dates, intended and obligated amounts, directorate, division, programme element and reference codes, the awardee organization with its Unique Entity Identifier (UEI) and state, the principal investigator, the title and the abstract. The analysis sample contains awards to US organizations of three types (standard grants, continuing grants and cooperative agreements) in the research directorates (BIO, CISE, EDU, ENG, GEO, MPS, SBE, TIP and the Office of the Director), 147,249 awards. Fiscal years follow the award date. Amounts are intended totals; obligated amounts are used only in robustness checks.
+
+\subsection*{Transfers and collaborative projects}
+When a principal investigator moves, NSF reissues the award to the new institution under a new identifier with the same abstract. I treat an award as a transfer when its abstract repeats that of an award that started more than 365 days earlier and remove it, since it is not a new funding decision (5,011 awards). Transfers of awards made before FY2011 cannot be identified, so FY2011 and FY2012 are used only for robustness. NSF also issues a separate award to each institution in a ``Collaborative Research'' project. I link such awards when they share the normalized title, with programme tags removed, or the opening 600 characters of the normalized abstract, and their start dates chain within 365 days; connected components of this linkage are projects. Every other award is a single-institution project. A project's fiscal year is that of its earliest award, and its hyperedge is the set of distinct institutions among its awards.
+
+\subsection*{Institutions}
+Organizations are identified by UEI, or by normalized name and state where no UEI is recorded. I matched them to the IPEDS 2023 directory by exact name or IPEDS alias within the state, then by the IPEDS name without its campus suffix (taking the largest campus by enrolment where several share a base name), then by fuzzy matching within the state that requires the same first word and a token-set and token-sort similarity of at least 92, together with a list of legal names (for example research foundations) that normalization does not reduce to the institution's name. Matched organizations cover 89\% of awards; unmatched organizations are companies, museums, laboratories and other nonprofits and form the non-academic tier. Tiers follow the 2021 Carnegie basic classification: R1 (doctoral, very high research activity), R2 (doctoral, high research activity) and other academic institutions. Historically Black and tribal colleges are identified from IPEDS. Hispanic-serving, predominantly Black and Native American-serving institutions are approximated from undergraduate enrolment shares at the statutory thresholds (25\%, 40\% and 10\%); Asian American and Native American Pacific Islander-serving status is not used because enrolment alone qualifies most large research universities. EPSCoR status follows the 28 jurisdictions whose eligibility the CHIPS and Science Act of 2022 fixed through FY2027. Several NSF organizations can map to one IPEDS campus; the campus is the unit of analysis.
+
+\subsection*{Topics and exposure}
+Priority-sensitive awards are those whose title and abstract, after removal of NSF's closing statement on review criteria, contain at least two distinct terms on diversity, equity, inclusion and broadening participation, or a term on misinformation or on environmental justice. Scientific uses of the same words (genetic or species diversity, fluid inclusions, minority carriers) are removed before matching. I validated the flags against NSF's list of terminated awards (1,667 awards, exported on 5 June 2025): among awards made in FY2021--2024, flagged awards were terminated at a rate of 11.6\% against 0.9\% for other awards (odds ratio 14.6, Fisher exact $p<10^{-15}$), and the flags cover 78\% of terminated awards. The share of flagged awards among new awards fell from 19.1\% in FY2024 to 3.5\% in FY2025. A non-negative matrix factorization\cite{lee1999} with 40 components on the TF--IDF matrix of titles and abstracts assigns each award a dominant topic. For each institution, termination exposure is the share of its FY2021--2024 awards later terminated, and topic exposure is $\sum_k s_{ik}\log\big(n_k^{2025}/\bar n_k^{2021\text{--}2024}\big)$, where $s_{ik}$ is the share of the institution's FY2021--2024 awards in topic $k$ and $n_k$ the national number of awards in that topic. Exposures are standardized.
+
+\subsection*{Concentration and interrupted time series}
+For each fiscal year I computed the number of funded institutions, the Gini coefficient and Herfindahl index of award dollars and counts across institutions, the shares of the ten and fifty largest institutions, and a within-directorate Gini weighted by directorates' 2013--2024 dollar shares. The fixed-population versions include every academic institution funded in FY2013--2024, with zeros in years without awards. For each series I fitted a linear trend on FY2013--2024 and compared FY2025 with the trend's 95\% prediction interval\cite{bernal2017}. Placebo tests repeat the procedure for each year $s$ from 2017 to 2024, with the trend fitted on years before $s$, and report the share of placebo deviations at least as large as that of FY2025.
+
+\subsection*{Panel models}
+Let $y_{idt}$ be the number of awards (or dollars) of institution $i$ in directorate $d$ and fiscal year $t$, for all institution--directorate pairs with an award in FY2013--2024. The Poisson pseudo-maximum-likelihood models\cite{santos2006,correia2020} are
+\begin{equation}
+\mathbb{E}[y_{idt}] = \exp\Big(\alpha_{id} + \gamma_{dt} + \mathbb{1}[t=2025]\,\mathbf{x}_i^\top\boldsymbol\beta + \sum_{g\in\{\mathrm{R2},\mathrm{OA}\}}\delta_g\,(t-2019)\,\mathbb{1}[i\in g]\Big),
+\end{equation}
+where $\alpha_{id}$ and $\gamma_{dt}$ are fixed effects, $\mathbf{x}_i$ contains tier, EPSCoR and minority-serving indicators and the exposures, and the last term gives tier-specific linear trends. The event study replaces the 2025 interactions with fiscal-year--tier interactions (reference FY2024) and drops the trends. For the extensive margin, the outcome is whether institution $i$ received any award in year $t$, for every institution with a project in the preceding $W$ years ($W=5$; 3 and 7 in robustness), estimated by ordinary least squares with fiscal-year fixed effects on the log number of prior projects, the log number of strong-tie partners (institutions sharing at least two projects in the window), tier, EPSCoR and minority-serving indicators, and their interactions with FY2025. A logit is not used because active R1 universities are funded in every year. Standard errors are clustered by institution throughout.
+
+\subsection*{Relational hyperevent model}
+Each multi-institution project funded in FY2016--2025 is matched with ten sets of institutions of the same size drawn at random from the institutions with a project in the preceding five years. For each observed or sampled set I computed, from the projects in the window, the share of member pairs with a joint project, the mean log activity of its members, and indicators for whether all members belong to one tier and whether an R1 university is among them, together with the shares of EPSCoR and minority-serving members. A conditional logit, stratified by event, estimates the effect of these statistics and of their interactions with FY2025; this case--control design is the sampled likelihood of a relational hyperevent model\cite{lerner2020,lerner2023}.
+
+\subsection*{Tier quotient and assortativity}
+For each fiscal year, every multi-institution hyperedge of size $k$ adds $1/(k-1)$ to the mixing-matrix entries of each pair of its members' tiers, so that each hyperedge contributes the same total weight. With $e_{ab}$ the normalized matrix, $a_a=\sum_b e_{ab}$ and $b_b=\sum_a e_{ab}$, the weighted categorical assortativity is $r=(\sum_a e_{aa}-\sum_a a_a b_a)/(1-\sum_a a_a b_a)$\cite{newman2003}. Null distributions come from 100 curveball randomizations per year of the institution--hyperedge incidence matrix, which keep institution degrees and hyperedge sizes fixed\cite{strona2014,carstens2015}. Quotient graphs were drawn with networkx and Graphviz.
+
+\subsection*{Robustness}
+The Supplementary Information reports all models with trends from FY2011, history windows of three and seven years, award windows restricted to February--September, and the predictive accuracy of the hyperevent model by year, in which a model fitted on year $t-1$ scores the projects of year $t$ against their random controls. The area under the receiver operating characteristic curve was between 0.98 and 0.99 in every year from 2017 to 2025, with no break in FY2025 ($p=0.30$).
+
+% ---------------------------------------------------------------- Back matter
+\section*{Data availability}
+All data are public: NSF awards from the NSF Award Search interface (\url{https://www.nsf.gov/awardsearch}), the list of terminated awards from NSF (\url{https://www.nsf.gov/updates-on-priorities}), and the IPEDS 2023 directory and fall enrolment files from the National Center for Education Statistics. The processed award, project and institution tables will be deposited with the code.
+
+\section*{Code availability}
+The code that reproduces every result and figure is available at \url{https://github.com/mboudour/nsf-2025-contraction}.
+
+\section*{Acknowledgements}
+The author received no funding for this work.
+
+\section*{Competing interests}
+The author declares no competing interests.
+
+\section*{Use of AI tools}
+Claude (Anthropic) was used solely to assist with language editing. The author reviewed and approved the final manuscript and takes full responsibility for its content.
+
+\bibliographystyle{unsrtnat}
+\bibliography{nsf2025_refs}
+
+\ifdefined\PREPRINT
+\clearpage
+\includepdf[pages=-]{nsf2025_SI.pdf}
+\fi
+
+\end{document}

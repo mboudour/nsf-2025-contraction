@@ -1,0 +1,59 @@
+R1 FY2011 baseline (interrupted time series):
+                                          check          metric  obs_2025  pred_2025      diff       t      p  max_abs_placebo_t  p_placebo  n_placebo
+                   RQ1 metrics, trend 2011-2024        gini_amt    0.7786     0.8129   -0.0343 -4.0817 0.0015             2.2395     0.1111        NaN
+                   RQ1 metrics, trend 2011-2024          gini_n    0.7320     0.7582   -0.0262 -4.0731 0.0015             2.0853     0.1111        NaN
+                   RQ1 metrics, trend 2011-2024       top10_amt    0.1531     0.1392    0.0139  0.4225 0.6801             1.1524     0.3333        NaN
+                   RQ1 metrics, trend 2011-2024       top50_amt    0.4674     0.4664    0.0010  0.0450 0.9648             2.0241     1.0000        NaN
+                   RQ1 metrics, trend 2011-2024         top10_n    0.1259     0.1250    0.0009  0.1906 0.8520             2.1375     0.8889        NaN
+                   RQ1 metrics, trend 2011-2024         top50_n    0.4287     0.4274    0.0014  0.1167 0.9090             1.8371     1.0000        NaN
+                   RQ1 metrics, trend 2011-2024 gini_within_dir    0.6324     0.6538   -0.0215 -1.7734 0.1015             2.1235     0.3333        NaN
+                   RQ1 metrics, trend 2011-2024     active_inst 1109.0000  1363.8022 -254.8022 -5.5456 0.0001             1.5457     0.1111        NaN
+RQ1b academic fixed population, trend 2011-2024          funded  590.0000   691.8462 -101.8462 -3.9820 0.0018                NaN     0.0909       10.0
+RQ1b academic fixed population, trend 2011-2024          gini_n    0.8703     0.8634    0.0069  1.4163 0.1821                NaN     0.5455       10.0
+RQ1b academic fixed population, trend 2011-2024        gini_amt    0.8886     0.8844    0.0041  0.5972 0.5615                NaN     0.7273       10.0
+
+R2 history windows 3 and 7 years (2025 interactions; main analysis uses 5):
+ window     model              term    coef     se      p
+      3 RQ3a RHEM       post_subrep -0.2672 0.7507 0.7219
+      3 RQ3a RHEM          post_act  0.2356 0.1711 0.1685
+      3 RQ3a RHEM    post_same_tier -0.2770 0.3098 0.3713
+      3 RQ3a RHEM       post_has_R1 -0.2581 0.3339 0.4395
+      3 RQ3a RHEM post_share_epscor -0.1831 0.4326 0.6721
+      3 RQ3a RHEM    post_share_msi  0.3423 0.4386 0.4351
+      3  RQ3b LPM       post_lprior -0.0045 0.0149 0.7610
+      3  RQ3b LPM      post_lstrong  0.0285 0.0174 0.1017
+      3  RQ3b LPM           post_R2 -0.1174 0.0309 0.0001
+      3  RQ3b LPM          post_OTH -0.1403 0.0449 0.0018
+      3  RQ3b LPM        post_NONAC -0.0964 0.0474 0.0422
+      3  RQ3b LPM       post_epscor  0.0040 0.0203 0.8442
+      3  RQ3b LPM          post_msi -0.0240 0.0289 0.4054
+      7 RQ3a RHEM       post_subrep -0.3195 0.7666 0.6768
+      7 RQ3a RHEM          post_act -0.2520 0.1757 0.1515
+      7 RQ3a RHEM    post_same_tier -1.2136 0.3601 0.0008
+      7 RQ3a RHEM       post_has_R1 -0.2934 0.3933 0.4557
+      7 RQ3a RHEM post_share_epscor -0.0801 0.5377 0.8816
+      7 RQ3a RHEM    post_share_msi -0.2346 0.5317 0.6591
+      7  RQ3b LPM       post_lprior -0.0432 0.0113 0.0001
+      7  RQ3b LPM      post_lstrong  0.0673 0.0179 0.0002
+      7  RQ3b LPM           post_R2 -0.0419 0.0317 0.1854
+      7  RQ3b LPM          post_OTH -0.1145 0.0458 0.0124
+      7  RQ3b LPM        post_NONAC -0.0988 0.0469 0.0351
+      7  RQ3b LPM       post_epscor  0.0154 0.0151 0.3067
+      7  RQ3b LPM          post_msi -0.0234 0.0261 0.3709
+
+R3 hyperlink prediction AUC by FY (train t-1, test t):
+  fy  n_events  auc_model  auc_subrep_only
+2017       629     0.9771           0.9700
+2018       661     0.9763           0.9684
+2019       608     0.9782           0.9742
+2020       779     0.9896           0.9888
+2021       958     0.9905           0.9901
+2022       951     0.9899           0.9893
+2023       979     0.9836           0.9827
+2024       905     0.9867           0.9853
+2025       740     0.9847           0.9849
+
+R3 interrupted time series on AUC (trend 2017-2024; few points, read with care):
+         metric  obs_2025  pred_2025    diff       t      p  n_placebo  p_placebo
+      auc_model    0.9847     0.9915 -0.0069 -1.1230 0.3043          4        0.4
+auc_subrep_only    0.9849     0.9932 -0.0083 -0.9984 0.3566          4        0.8

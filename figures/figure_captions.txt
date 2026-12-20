@@ -1,0 +1,9 @@
+Figure 1. Academic institutions receiving at least one NSF award per fiscal year, among the 1350 academic institutions funded at least once in FY2013–2024. The dashed line is the linear trend fitted on FY2013–2024; the bar marks its 95% prediction interval for FY2025. Observed 589, predicted 701 (t = -5.11).
+
+Figure 2. Event study of award counts in an institution × directorate × fiscal-year panel (Poisson pseudo-maximum likelihood with institution×directorate and directorate×year fixed effects, standard errors clustered by institution). Points are FY coefficients for R2 and other academic institutions relative to R1, with FY2024 as reference; bars are 95% confidence intervals. Other academic institutions, FY2025: -0.252 (SE 0.065).
+
+Figure 3. FY2025 interactions in a linear probability model of being funded among institutions active in the preceding history window (FY2017–2025, fiscal-year fixed effects, standard errors clustered by institution), for windows of 3, 5 and 7 years. (a) Log number of strong-tie partners (at least two joint projects in the window); (b) tier indicators relative to R1. Bars are 95% confidence intervals. Five-year window, strong ties: 0.056 (p = 0.001).
+
+Figure 4. Tier quotient of the multi-institution collaboration hypergraph, (a) pooled FY2021–2024 (3793 hyperedges) and (b) FY2025 (740 hyperedges). Nodes are tiers, with area proportional to the number of institutions of the tier that took part in at least one collaborative project; edge widths and labels give the share of collaboration weight between (or, as loops, within) tiers, each hyperedge of size k contributing 1/(k−1) per member pair. Weighted tier assortativity: r = 0.121 in FY2021–2024 and r = 0.148 in FY2025.
+
+Figure S1. Weighted tier assortativity of the collaboration hypergraph by fiscal year (four tiers: R1, R2, other academic, non-academic) and the mean of 100 curveball randomizations that keep institution degrees and hyperedge sizes fixed.

@@ -1,0 +1,60 @@
+projects: 127473; multi-institution hyperedges (inst_id level): 11285
+
+RQ3a RHEM (7894 hyperevents):
+             term    coef     se      p
+           subrep  2.1933 0.2489 0.0000
+              act  2.2673 0.0541 0.0000
+        same_tier  1.3274 0.1057 0.0000
+           has_R1 -0.4693 0.1140 0.0000
+     share_epscor  0.2164 0.1409 0.1247
+        share_msi  0.4038 0.1492 0.0068
+      post_subrep  0.4338 0.8348 0.6033
+         post_act -0.0339 0.1825 0.8526
+   post_same_tier -0.6666 0.3650 0.0678
+      post_has_R1 -0.2662 0.3777 0.4810
+post_share_epscor  0.0216 0.5251 0.9671
+   post_share_msi  0.3577 0.5257 0.4963
+
+RQ3a event study (reference FY2024):
+           term    coef     se      p
+         subrep  1.9868 0.7559 0.0086
+      same_tier  1.0268 0.2801 0.0002
+            act  2.2820 0.0522 0.0000
+         has_R1 -0.4747 0.1097 0.0000
+   share_epscor  0.2059 0.1365 0.1315
+      share_msi  0.5460 0.1443 0.0002
+   subrep_y2016  0.0169 0.9542 0.9859
+same_tier_y2016  1.0949 0.3403 0.0013
+   subrep_y2017  0.2201 1.1107 0.8429
+same_tier_y2017  1.1538 0.3632 0.0015
+   subrep_y2018  0.2618 1.0322 0.7998
+same_tier_y2018  0.9236 0.3595 0.0102
+   subrep_y2019 -0.1525 1.0855 0.8883
+same_tier_y2019  0.3069 0.3887 0.4298
+   subrep_y2020  0.5811 1.1716 0.6199
+same_tier_y2020 -0.3989 0.4163 0.3380
+   subrep_y2021  0.1605 1.0586 0.8795
+same_tier_y2021 -0.7198 0.4238 0.0894
+   subrep_y2022  0.1854 1.0559 0.8606
+same_tier_y2022 -0.5570 0.4088 0.1731
+   subrep_y2023 -0.3715 0.9736 0.7028
+same_tier_y2023 -0.0389 0.3924 0.9210
+   subrep_y2025  0.6175 1.0984 0.5740
+same_tier_y2025 -0.2486 0.4320 0.5650
+
+RQ3b institution LPM (29919 inst-years, FY FE):
+        term    coef     se      p
+      lprior  0.3263 0.0059 0.0000
+     lstrong -0.1746 0.0086 0.0000
+          R2  0.3010 0.0225 0.0000
+         OTH  0.3187 0.0255 0.0000
+       NONAC  0.1867 0.0272 0.0000
+      epscor  0.0087 0.0069 0.2075
+         msi  0.0138 0.0103 0.1812
+ post_lprior -0.0325 0.0127 0.0105
+post_lstrong  0.0556 0.0173 0.0013
+     post_R2 -0.0722 0.0292 0.0132
+    post_OTH -0.1387 0.0432 0.0013
+  post_NONAC -0.1191 0.0451 0.0083
+ post_epscor  0.0068 0.0167 0.6859
+    post_msi -0.0289 0.0272 0.2884

@@ -1,0 +1,60 @@
+awards in: 152453; analysis sample: 147249
+transfers/continuations removed (same abstract as an award starting >365 days earlier): 5011
+transfers by FY: 2011:0, 2012:22, 2013:130, 2014:234, 2015:316, 2016:355, 2017:398, 2018:422, 2019:400, 2020:380, 2021:339, 2022:346, 2023:558, 2024:594, 2025:517
+name-based institution rows: 877; merged into UEI keys: 2
+institutions before: 6729; after: 6728
+outputs: awards_analysis.parquet, projects.parquet, institutions_c.csv
+projects: 127473; collaborative clusters: 13797
+collaborative clusters with 1 institution: 3370 (24.4%); spanning >1 directorate: 68
+
+Collaborative cluster size (institutions):
+n_inst
+1     3370
+2     7556
+3     2052
+4      520
+5      179
+6       63
+7       26
+8        9
+9       10
+10       5
+11       4
+12       1
+16       1
+21       1
+
+Per FY (projects):
+      projects  multi_inst  mean_size_multi  amount_musd  share_multi  active_inst
+fy                                                                                
+2011      8501         507             2.33         4412        0.060         1240
+2012      8857         527             2.46         4450        0.060         1273
+2013      8444         545             2.36         4315        0.065         1235
+2014      8284         544             2.34         4488        0.066         1162
+2015      9214         568             2.43         4502        0.062         1248
+2016      9201         624             2.46         4810        0.068         1307
+2017      8815         599             2.39         4532        0.068         1239
+2018      9040         625             2.37         5491        0.069         1290
+2019      8585         590             2.41         4767        0.069         1275
+2020      9086         774             2.39         5645        0.085         1332
+2021      8360         954             2.41         6279        0.114         1387
+2022      8394         948             2.45         5748        0.113         1355
+2023      8266         979             2.50         6004        0.118         1327
+2024      8091         904             2.44         5926        0.112         1355
+2025      6335         739             2.30         4466        0.117         1116
+
+Largest collaborative clusters:
+  fy  n_awards  n_inst  dir                                                                                                                                                                               title
+2023        21      21  BIO                                                                             Collaborative Research: Ranges: Building Capacity to Extend Mammal Specimens from Western North America
+2019        16      16  BIO                                 Collaborative Research: Digitization TCN: Digitizing collections to trace parasite-host associations and predict the spread of vector-borne disease
+2022        12      12  SBE                                                                Collaborative Research: SAI-P: Institutional Design Innovation for Power System Reliability as the Grid Decarbonizes
+2011        11      11  BIO                             Collaborative Research: Digitization TCN: InvertNet--An Integrative Platform for Research on Environmental Change, Species Discovery and Identification
+2018        11      11 CISE                                                                 Collaborative Research: Community Planning for Scalable Cyberinfrastructure to Support Multi-Messenger Astrophysics
+2023        11      11  BIO Collaborative Research: Digitization TCN: iDigBees Network, Towards Complete Digitization of US Bee Collections to Promote Ecological and Evolutionary Research in a Keystone Clade
+2021        11      11  EDU                                                                          Collaborative Research: Investigating STEM Teacher Preparation and Rural Teacher Persistence and Retention
+2016        10      10  EDU                  Collaborative Research: A National Consortium for Synergistic Undergraduate Mathematics via Multi-Institutional Interdisciplinary Teaching Partnerships (SUMMIT-P)
+2012        10      10  BIO                                                                                                   Collaborative Research:   AVATOL - Next Generation Phenomics for the Tree of Life
+2021        10      10  BIO                                                              Collaborative Research: Digitization TCN: Extending Anthophila research through image and trait digitization (Big-Bee)
+
+Titles split into >1 project by the start-date gap rule:
+51 titles

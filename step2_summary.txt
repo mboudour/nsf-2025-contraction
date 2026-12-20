@@ -1,0 +1,118 @@
+files read: 180; raw rows: 152453; unique awards: 152453
+output: data/processed/awards.parquet
+FY mismatch (date-based FY != harvest FY): 0
+missing date: 0; missing estimatedTotalAmt: 0; missing dirAbbr: 0
+non-US awardees: 196
+institution keys: 10406 (UEI-based: 6126)
+
+Per FY:
+          n  collab  est_total_musd  missing_uei  n_inst
+fy                                                      
+2011   9573    1436            4468          525    1575
+2012  10053    1540            4555          489    1616
+2013   9702    1577            4417          454    1561
+2014   9653    1555            5196          416    1506
+2015  10741    1675            4839          428    1609
+2016  10908    1814            5413          404    1664
+2017  10433    1724            5032          332    1564
+2018  10568    1804            6452          164    1449
+2019  10103    1756            5221          191    1478
+2020  10844    2194            6043          232    1594
+2021  10494    2642            6699          329    1746
+2022  10499    2580            6551          286    1662
+2023  10557    2826            7626          202    1563
+2024  10290    2622            6868          170    1553
+2025   8035    2119            5589          117    1251
+
+Transaction types:
+transType
+Standard Grant                    112276
+Continuing Grant                   33319
+Fellowship Award                    4153
+Cooperative Agreement               1883
+Contract Interagency Agreement       565
+Interagency Agreement                189
+Contract                              34
+Contract-BOA/Task Order               24
+Fixed Amount Award                    10
+
+Directorate x FY (award counts):
+fy       2011  2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025
+dirAbbr                                                                                          
+BFA         6     5     2     5     4     5     6    10    10     8    10    12     0     0     0
+BIO      1106  1118  1098  1062  1183  1220  1022  1037   924  1206  1084  1069   968   892   677
+CISE     1281  1482  1423  1520  1680  1772  1686  1875  1830  1780  1633  1716  1772  1625  1312
+EDU       814   889   776   712   843   957   936   971   899   959  1011  1097   997  1127   677
+ENG      1408  1385  1479  1406  1654  1563  1521  1571  1503  1468  1338  1497  1528  1451  1287
+GEO      1399  1429  1382  1285  1318  1356  1358  1207  1263  1299  1406  1151  1095  1052   734
+IACC        0     0     0     0     0     0     0     1     0     0     0     0     0     0     0
+IRM         8     6     9     6    13     8    20    24    11    14    23    24     0     0     0
+MPS      1959  2157  1943  2013  2277  2185  2070  2292  2075  2246  2141  2194  2310  2156  1825
+NCO         0     0     0     1     0     0     0     0     1     0     0     0     0     0     0
+NNCO        0     0     0     0     1     0     1     1     1     0     0     0     0     0     0
+NSB         5     9     4     6     2     4     3     3     2     4     2     7     2     0     0
+OCIO        0     0     0     0     0     1     0     0     1     0     1     1     0     0     0
+OD        344   282   234   288   264   257   227   122   102   200   247   250   301   360   280
+OPP         0     0     1     2     0     0     0     0     0     0     0     0     0     0     0
+PPCC        0     0     0     0     0     0     0     0     0     0     0     0     0     1     3
+RICC        0     0     1     1     1     4     3    11    10     4     2    11    16    17    35
+SBE       857   867   790   828   933   876   911   855   773   948   805   717   705   699   468
+TIP       386   424   560   518   568   700   669   588   698   708   791   753   863   910   737
+
+Top 25 institutions:
+    inst_key                                                name state  n_awards  n_awards_2025
+GNJ7BBP73WE9   Regents of the University of Michigan - Ann Arbor    MI      2498            117
+HD1WMN6945W6                            University of Washington    WA      2114            102
+Y8CWNJRCNN91          University of Illinois at Urbana-Champaign    IL      1992             91
+NPM2J7MSCF61             Pennsylvania State Univ University Park    PA      1960             93
+EMW9FC8J3HN4                   Georgia Tech Research Corporation    GA      1952             96
+V6AFQPN18437                       University of Texas at Austin    TX      1862             95
+LCLSJAGTNZQ7                     University of Wisconsin-Madison    WI      1836            109
+SPVKK1RC2MZ3                   University of Colorado at Boulder    CO      1754             70
+YRXVL4JYCEF5                                   Purdue University    IN      1750            108
+GS3YEVSS12N6                   University of California-Berkeley    CA      1710             89
+NTLHJXM55KZ6                            Arizona State University    AZ      1657             89
+F4N1QNPB95M4                                 Columbia University    NY      1639             65
+KABJZBBJ4B54                 University of Minnesota-Twin Cities    MN      1605             76
+G56PUALJ3KT5                                  Cornell University    NY      1573             94
+E2NYLCDML6V1               Massachusetts Institute of Technology    MA      1543             68
+NPU8ULVAAS23                University of Maryland, College Park    MD      1504             68
+U3NKNFLNQ613                          Carnegie Mellon University    PA      1422             74
+RN64EPNH8JC6                University of California-Los Angeles    CA      1411             53
+UYTTZT6G9DT1                  University of California-San Diego    CA      1388             64
+NNFQH1JAPEP3                               University of Florida    FL      1371             84
+QDE5UHE5XD16 Virginia Polytechnic Institute and State University    VA      1367             69
+DLWBSLWAJWR1                          OHIO STATE UNIVERSITY, THE    OH      1352             58
+U3NVH931QJJ3                     North Carolina State University    NC      1320             85
+HJD6G4D6TJY5                                 Stanford University    CA      1288             45
+R28EKN92ZTZ9                           Michigan State University    MI      1238             65
+
+Example collaborative title groups (normalized title, n awards):
+title_norm
+ranges building capacity to extend mammal specimens from western north america                                                                               21
+lsc center for coatings research                                                                                                                             16
+digitization tcn digitizing collections to trace parasite host associations and predict the spread of vector borne disease                                   15
+using protein function prediction to promote hypothesis driven thinking in undergraduate biochemistry education                                              13
+digitization tcn invertnet an integrative platform for research on environmental change species discovery and identification                                 12
+agnes algebraic geometry northeastern series                                                                                                                 12
+a national consortium for synergistic undergraduate mathematics via multi institutional interdisciplinary teaching partnerships summit p                     11
+digitization tcn idigbees network towards complete digitization of us bee collections to promote ecological and evolutionary research in a keystone clade    11
+community planning for scalable cyberinfrastructure to support multi messenger astrophysics                                                                  11
+investigating stem teacher preparation and rural teacher persistence and retention                                                                           11
+
+Collaborative title groups: 14207; size distribution:
+1     3725
+2     7063
+3     2385
+4      656
+5      228
+6       76
+7       31
+8       16
+9       11
+10       5
+11       5
+12       2
+13       1
+15       1
+16       1

@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+pyfixest>=0.18
+pyarrow>=14
+rapidfuzz>=3.0
+networkx>=3.0
+pygraphviz>=1.11
+matplotlib>=3.8

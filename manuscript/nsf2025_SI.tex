@@ -1,0 +1,76 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../figures/}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\onehalfspacing
+
+\title{Supplementary Information for\\[4pt] Collaborative Embeddedness and Institutional Survival under the 2025 NSF Funding Contraction}
+\author{Moses Boudourides}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Supplementary Note 1. Data construction}
+
+The award records were collected from the NSF Award Search interface one calendar month at a time for award dates between 1 October 2010 and 30 September 2025, giving 152,453 unique awards. Restricting to US organizations, to standard grants, continuing grants and cooperative agreements, and to the research directorates leaves 147,249 awards. Of these, 5,011 repeat the abstract of an award that started more than 365 days earlier and are treated as transfers, leaving 142,238 awards. Linking partner awards of collaborative projects gives 127,473 projects, of which 11,285 involve more than one institution after organizations are mapped to IPEDS campuses.
+
+Collaborative awards are linked when their titles begin with ``Collaborative Research'' and they share either the normalized title, after removal of programme tags such as RUI or EAGER, or the opening 600 characters of the normalized abstract, with start dates that chain within 365 days. Of the resulting clusters, 24.4\% contain a single institution; these are cases in which only one partner was funded or in which partner awards carry different abstracts and titles, and they are treated as single-institution projects.
+
+Organizations were matched to the IPEDS 2023 directory in four passes: exact match of the normalized name or an IPEDS alias within the state; the IPEDS name stripped of its campus suffix, taking the campus with the largest undergraduate enrolment when several share a base name; a list of legal names that normalization does not reduce to the institution's name (for example research foundations and auxiliary corporations); and fuzzy matching within the state, requiring the same first word and token-set and token-sort similarities of at least 92. Matched organizations account for 89\% of awards.
+
+\section*{Supplementary Note 2. Topic flags}
+
+Before matching, NSF's closing statement on review criteria is removed from each abstract, and scientific uses of the same words are neutralized (genetic, species, functional and other forms of \emph{diversity}; fluid, melt and mineral \emph{inclusions}; \emph{minority} carriers, spins and phases; \emph{equity} markets and returns). The DEI flag requires at least two distinct terms from: diversity, equity, equitable, inclusion, inclusive, inclusivity, underrepresented, underserved, marginalized, minority or minorities, historically excluded, broaden or broadening participation, BIPOC, Hispanic, Latino/a/x, African American, women in STEM/science/engineering/computing, gender, LGBT, racial, racism, anti-racist, social justice, Indigenous, tribal, first-generation, intersectional, HBCU, minority-serving and Hispanic-serving. The misinformation flag requires one of misinformation, disinformation, malinformation, fact-checking, content moderation, fake news or information integrity; the environmental-justice flag one of environmental, climate or energy justice, frontline communities or Justice40. Table~\ref{tab:s1} validates the flags against NSF's list of terminated awards and Table~\ref{tab:s2} reports them by year.
+
+\input{si_tables/S1_flags}
+\input{si_tables/S2_flags_by_fy}
+
+\section*{Supplementary Note 3. Concentration}
+
+Table~\ref{tab:s3} reports every concentration measure over active institutions; Table~\ref{tab:s4} the fixed-population measures and the main measures with trends fitted from FY2011. The Gini coefficient over active institutions falls in FY2025 because the institutions that stop receiving awards are small; this is why the fixed population is used in the main text.
+
+\input{si_tables/S3_rq1_its}
+\input{si_tables/S4_rq1_fixed}
+
+\section*{Supplementary Note 4. Panel models}
+
+\input{si_tables/S5_ppml_a}
+\input{si_tables/S6_ppml_b}
+\input{si_tables/S7_event_study}
+
+\section*{Supplementary Note 5. Recurring collaboration}
+
+\input{si_tables/S8_rhem}
+\input{si_tables/S9_lpm}
+
+\section*{Supplementary Note 6. Tier assortativity and predictability}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\linewidth]{figS1_assortativity.pdf}
+\caption{Weighted tier assortativity of the collaboration hypergraph by fiscal year (four tiers: R1, R2, other academic, non-academic) and the mean of 100 curveball randomizations that keep institution degrees and hyperedge sizes fixed.}
+\label{fig:s1}
+\end{figure}
+
+\input{si_tables/S10_assort}
+\input{si_tables/S11_its_rq4_auc}
+
+\clearpage
+\section*{Supplementary Note 7. Topics}
+
+\input{si_tables/S12_topics}
+
+\end{document}
