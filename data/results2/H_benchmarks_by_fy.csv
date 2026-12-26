@@ -1,0 +1,493 @@
+fy,group,bench,n,obs,exp,design
+2015,academic,dir_poisson,1121,633,671.5020208866933,rolling
+2015,R2,dir_poisson,123,118,116.01094946612044,rolling
+2015,other academic,dir_poisson,852,369,409.49642989981675,rolling
+2015,non-academic,dir_poisson,1845,361,660.8504812085785,rolling
+2015,academic,dir_multinomial,1121,633,671.5497775872523,rolling
+2015,R2,dir_multinomial,123,118,116.01408241979875,rolling
+2015,other academic,dir_multinomial,852,369,409.5410365570459,rolling
+2015,non-academic,dir_multinomial,1845,361,660.9847911365204,rolling
+2015,academic,div_poisson,1121,633,667.0799688285192,rolling
+2015,R2,div_poisson,123,118,116.22604882774401,rolling
+2015,other academic,div_poisson,852,369,404.8596224690445,rolling
+2015,non-academic,div_poisson,1845,361,656.6953286167384,rolling
+2015,academic,prog_poisson,1121,633,655.0428243283325,rolling
+2015,R2,prog_poisson,123,118,115.16574643819493,rolling
+2015,other academic,prog_poisson,852,369,393.8838635203671,rolling
+2015,non-academic,prog_poisson,1845,361,566.7581235269452,rolling
+2015,academic,project_mc,1121,633,665.3,rolling
+2015,R2,project_mc,123,118,115.95,rolling
+2015,other academic,project_mc,852,369,403.36,rolling
+2015,non-academic,project_mc,1845,361,657.77,rolling
+2016,academic,dir_poisson,1127,643,683.1875489919918,rolling
+2016,R2,dir_poisson,126,118,117.15637992585764,rolling
+2016,other academic,dir_poisson,855,379,420.03594541834633,rolling
+2016,non-academic,dir_poisson,1852,360,683.8191385932414,rolling
+2016,academic,dir_multinomial,1127,643,683.2377225786573,rolling
+2016,R2,dir_multinomial,126,118,117.15957648815069,rolling
+2016,other academic,dir_multinomial,855,379,420.0829047013933,rolling
+2016,non-academic,dir_multinomial,1852,360,683.9449547941415,rolling
+2016,academic,div_poisson,1127,643,679.5138023971426,rolling
+2016,R2,div_poisson,126,118,117.36077035933141,rolling
+2016,other academic,div_poisson,855,379,416.15820553669244,rolling
+2016,non-academic,div_poisson,1852,360,686.4805611418217,rolling
+2016,academic,prog_poisson,1127,643,661.541388527389,rolling
+2016,R2,prog_poisson,126,118,115.83238794772377,rolling
+2016,other academic,prog_poisson,855,379,399.7195712995533,rolling
+2016,non-academic,prog_poisson,1852,360,619.7341248737459,rolling
+2016,academic,project_mc,1127,643,678.02,rolling
+2016,R2,project_mc,126,118,116.97,rolling
+2016,other academic,project_mc,855,379,415.05,rolling
+2016,non-academic,project_mc,1852,360,679.9,rolling
+2017,academic,dir_poisson,1128,613,669.5499623657748,rolling
+2017,R2,dir_poisson,125,117,116.12400261779138,rolling
+2017,other academic,dir_poisson,857,350,407.4307303486953,rolling
+2017,non-academic,dir_poisson,1895,328,636.8767641528937,rolling
+2017,academic,dir_multinomial,1128,613,669.6009127524312,rolling
+2017,R2,dir_multinomial,125,117,116.12715397545584,rolling
+2017,other academic,dir_multinomial,857,350,407.4785084439957,rolling
+2017,non-academic,dir_multinomial,1895,328,636.989692724269,rolling
+2017,academic,div_poisson,1128,613,667.1705957679292,rolling
+2017,R2,div_poisson,125,117,116.1476591954287,rolling
+2017,other academic,div_poisson,857,350,405.0273347578767,rolling
+2017,non-academic,div_poisson,1895,328,640.638338418715,rolling
+2017,academic,prog_poisson,1128,613,652.1712650678368,rolling
+2017,R2,prog_poisson,125,117,115.67537929637714,rolling
+2017,other academic,prog_poisson,857,350,390.5008642659071,rolling
+2017,non-academic,prog_poisson,1895,328,585.6026867118607,rolling
+2017,academic,project_mc,1128,613,664.12,rolling
+2017,R2,project_mc,125,117,115.71000000000001,rolling
+2017,other academic,project_mc,857,350,402.41,rolling
+2017,non-academic,project_mc,1895,328,635.77,rolling
+2018,academic,dir_poisson,1142,670,685.4350892369773,rolling
+2018,R2,dir_poisson,126,120,117.49495182034072,rolling
+2018,other academic,dir_poisson,870,404,421.94247650173685,rolling
+2018,non-academic,dir_poisson,1862,327,592.5198179931915,rolling
+2018,academic,dir_multinomial,1142,670,685.483600390591,rolling
+2018,R2,dir_multinomial,126,120,117.49796705717978,rolling
+2018,other academic,dir_multinomial,870,404,421.98794997642904,rolling
+2018,non-academic,dir_multinomial,1862,327,592.6215863987868,rolling
+2018,academic,div_poisson,1142,670,688.7375160573216,rolling
+2018,R2,div_poisson,126,120,117.56020681745754,rolling
+2018,other academic,div_poisson,870,404,425.1794873521761,rolling
+2018,non-academic,div_poisson,1862,327,593.918279724252,rolling
+2018,academic,prog_poisson,1142,670,689.3772499411042,rolling
+2018,R2,prog_poisson,126,120,117.15803620010709,rolling
+2018,other academic,prog_poisson,870,404,426.2218317216791,rolling
+2018,non-academic,prog_poisson,1862,327,578.6422118960486,rolling
+2018,academic,project_mc,1142,670,687.72,rolling
+2018,R2,project_mc,126,120,117.73,rolling
+2018,other academic,project_mc,870,404,423.99,rolling
+2018,non-academic,project_mc,1862,327,589.6600000000001,rolling
+2019,academic,dir_poisson,1175,627,683.867793067127,rolling
+2019,R2,dir_poisson,126,115,117.16415389795532,rolling
+2019,other academic,dir_poisson,903,366,420.71030145786017,rolling
+2019,non-academic,dir_poisson,1907,316,635.1341089438623,rolling
+2019,academic,dir_multinomial,1175,627,683.9176162975943,rolling
+2019,R2,dir_multinomial,126,115,117.16730616231963,rolling
+2019,other academic,dir_multinomial,903,366,420.75691738615876,rolling
+2019,non-academic,dir_multinomial,1907,316,635.2393681657204,rolling
+2019,academic,div_poisson,1175,627,677.6730895866206,rolling
+2019,R2,div_poisson,126,115,116.86664590714996,rolling
+2019,other academic,div_poisson,903,366,414.8137889482456,rolling
+2019,non-academic,div_poisson,1907,316,636.5610141660367,rolling
+2019,academic,prog_poisson,1175,627,672.7110752049241,rolling
+2019,R2,prog_poisson,126,115,116.8231220473626,rolling
+2019,other academic,prog_poisson,903,366,409.89587226786836,rolling
+2019,non-academic,prog_poisson,1907,316,641.582690287498,rolling
+2019,academic,project_mc,1175,627,694.8700000000001,rolling
+2019,R2,project_mc,126,115,116.85000000000001,rolling
+2019,other academic,project_mc,903,366,432.04,rolling
+2019,non-academic,project_mc,1907,316,638.95,rolling
+2020,academic,dir_poisson,1186,661,714.6581421778508,rolling
+2020,R2,dir_poisson,125,118,116.99761490291277,rolling
+2020,other academic,dir_poisson,915,397,451.6629810023394,rolling
+2020,non-academic,dir_poisson,1998,347,655.8201267875068,rolling
+2020,academic,dir_multinomial,1186,661,714.7092377022135,rolling
+2020,R2,dir_multinomial,125,118,117.00034293146545,rolling
+2020,other academic,dir_multinomial,915,397,451.7113230018681,rolling
+2020,non-academic,dir_multinomial,1998,347,655.92203598131,rolling
+2020,academic,div_poisson,1186,661,696.9454859021116,rolling
+2020,R2,div_poisson,125,118,116.66078090229892,rolling
+2020,other academic,div_poisson,915,397,434.2891618733525,rolling
+2020,non-academic,div_poisson,1998,347,630.4678715238608,rolling
+2020,academic,prog_poisson,1186,661,699.1865060306651,rolling
+2020,R2,prog_poisson,125,118,117.28709432293815,rolling
+2020,other academic,prog_poisson,915,397,435.9009497621124,rolling
+2020,non-academic,prog_poisson,1998,347,659.0542862257482,rolling
+2020,academic,project_mc,1186,661,713.15,rolling
+2020,R2,project_mc,125,118,117.3,rolling
+2020,other academic,project_mc,915,397,449.85,rolling
+2020,non-academic,project_mc,1998,347,650.55,rolling
+2021,academic,dir_poisson,1177,681,695.1294524745649,rolling
+2021,R2,dir_poisson,125,117,116.54385736807502,rolling
+2021,other academic,dir_poisson,906,418,432.6005289267771,rolling
+2021,non-academic,dir_poisson,2039,304,669.9054791514235,rolling
+2021,academic,dir_multinomial,1177,681,695.1797116840937,rolling
+2021,R2,dir_multinomial,125,117,116.54685130488744,rolling
+2021,other academic,dir_multinomial,906,418,432.64768966398447,rolling
+2021,non-academic,dir_multinomial,2039,304,670.0112969795434,rolling
+2021,academic,div_poisson,1177,681,669.2526328591289,rolling
+2021,R2,div_poisson,125,117,114.79602845941187,rolling
+2021,other academic,div_poisson,906,418,408.48203443655234,rolling
+2021,non-academic,div_poisson,2039,304,632.1875205477418,rolling
+2021,academic,prog_poisson,1177,681,688.0580568327965,rolling
+2021,R2,prog_poisson,125,117,115.75862171271176,rolling
+2021,other academic,prog_poisson,906,418,426.3110455186961,rolling
+2021,non-academic,prog_poisson,2039,304,644.1657379142177,rolling
+2021,academic,project_mc,1177,681,694.33,rolling
+2021,R2,project_mc,125,117,116.57999999999998,rolling
+2021,other academic,project_mc,906,418,431.75,rolling
+2021,non-academic,project_mc,2039,304,664.78,rolling
+2022,academic,dir_poisson,1187,692,716.5553680577871,rolling
+2022,R2,dir_poisson,125,120,116.24825700202908,rolling
+2022,other academic,dir_poisson,916,426,454.33363131397596,rolling
+2022,non-academic,dir_poisson,2160,303,649.0168376148656,rolling
+2022,academic,dir_multinomial,1187,692,716.6072564655808,rolling
+2022,R2,dir_multinomial,125,120,116.25091198659273,rolling
+2022,other academic,dir_multinomial,916,426,454.3827393002672,rolling
+2022,non-academic,dir_multinomial,2160,303,649.1158866926985,rolling
+2022,academic,div_poisson,1187,692,688.3074272070737,rolling
+2022,R2,div_poisson,125,120,114.70022049173473,rolling
+2022,other academic,div_poisson,916,426,427.6368180952733,rolling
+2022,non-academic,div_poisson,2160,303,604.685898259371,rolling
+2022,academic,prog_poisson,1187,692,724.1154484574922,rolling
+2022,R2,prog_poisson,125,120,116.21547379013344,rolling
+2022,other academic,prog_poisson,916,426,461.9388128466048,rolling
+2022,non-academic,prog_poisson,2160,303,613.0438625055983,rolling
+2022,academic,project_mc,1187,692,710.22,rolling
+2022,R2,project_mc,125,120,115.98,rolling
+2022,other academic,project_mc,916,426,448.27,rolling
+2022,non-academic,project_mc,2160,303,645.62,rolling
+2023,academic,dir_poisson,1198,688,711.1205524936636,rolling
+2023,R2,dir_poisson,127,122,117.82405254472646,rolling
+2023,other academic,dir_poisson,925,420,447.31979531747663,rolling
+2023,non-academic,dir_poisson,2166,318,694.4471973701505,rolling
+2023,academic,dir_multinomial,1198,688,711.1716615690377,rolling
+2023,R2,dir_multinomial,127,122,117.82678269245167,rolling
+2023,other academic,dir_multinomial,925,420,447.3680968098422,rolling
+2023,non-academic,dir_multinomial,2166,318,694.5478797436851,rolling
+2023,academic,div_poisson,1198,688,680.6302244763476,rolling
+2023,R2,div_poisson,127,122,116.85748983812107,rolling
+2023,other academic,div_poisson,925,420,417.7958274514049,rolling
+2023,non-academic,div_poisson,2166,318,585.7162776065827,rolling
+2023,academic,prog_poisson,1198,688,692.2955072266665,rolling
+2023,R2,prog_poisson,127,122,117.75239632981737,rolling
+2023,other academic,prog_poisson,925,420,428.5724268742304,rolling
+2023,non-academic,prog_poisson,2166,318,588.0936995195192,rolling
+2023,academic,project_mc,1198,688,704.39,rolling
+2023,R2,project_mc,127,122,117.55999999999999,rolling
+2023,other academic,project_mc,925,420,440.86,rolling
+2023,non-academic,project_mc,2166,318,675.54,rolling
+2024,academic,dir_poisson,1228,711,728.8000168072099,rolling
+2024,R2,dir_poisson,127,119,119.36900106625994,rolling
+2024,other academic,dir_poisson,955,446,463.45799419403886,rolling
+2024,non-academic,dir_poisson,2162,291,677.5559415005846,rolling
+2024,academic,dir_multinomial,1228,711,728.8513367177354,rolling
+2024,R2,dir_multinomial,127,119,119.37187469635666,rolling
+2024,other academic,dir_multinomial,955,446,463.50635446922723,rolling
+2024,non-academic,dir_multinomial,2162,291,677.6497857893305,rolling
+2024,academic,div_poisson,1228,711,723.116095873361,rolling
+2024,R2,div_poisson,127,119,118.52459786194568,rolling
+2024,other academic,div_poisson,955,446,458.6264780246683,rolling
+2024,non-academic,div_poisson,2162,291,550.3391876332685,rolling
+2024,academic,prog_poisson,1228,711,721.993390806045,rolling
+2024,R2,prog_poisson,127,119,119.69927744058211,rolling
+2024,other academic,prog_poisson,955,446,456.3312258808652,rolling
+2024,non-academic,prog_poisson,2162,291,625.0121491516227,rolling
+2024,academic,project_mc,1228,711,723.14,rolling
+2024,R2,project_mc,127,119,119.18999999999998,rolling
+2024,other academic,project_mc,955,446,457.97999999999996,rolling
+2024,non-academic,project_mc,2162,291,663.5,rolling
+2025,academic,dir_poisson,1289,630,664.8309340510607,rolling
+2025,R2,dir_poisson,127,118,116.3680188675907,rolling
+2025,other academic,dir_poisson,1016,366,402.54221999047377,rolling
+2025,non-academic,dir_poisson,2127,246,539.1277606193166,rolling
+2025,academic,dir_multinomial,1289,630,664.8832555059149,rolling
+2025,R2,dir_multinomial,127,118,116.3715699207836,rolling
+2025,other academic,dir_multinomial,1016,366,402.5908205768511,rolling
+2025,non-academic,dir_multinomial,2127,246,539.2058701117708,rolling
+2025,academic,div_poisson,1289,630,666.4794981108448,rolling
+2025,R2,div_poisson,127,118,115.28928293205978,rolling
+2025,other academic,div_poisson,1016,366,405.30093696045975,rolling
+2025,non-academic,div_poisson,2127,246,411.18009362099747,rolling
+2025,academic,prog_poisson,1289,630,666.635554261982,rolling
+2025,R2,prog_poisson,127,118,115.08068574132425,rolling
+2025,other academic,prog_poisson,1016,366,405.6123766415685,rolling
+2025,non-academic,prog_poisson,2127,246,468.1594883189963,rolling
+2025,academic,project_mc,1289,630,667.95,rolling
+2025,R2,project_mc,127,118,116.42000000000002,rolling
+2025,other academic,project_mc,1016,366,405.59000000000003,rolling
+2025,non-academic,project_mc,2127,246,529.26,rolling
+2026,academic,dir_poisson,1288,507,608.9941644816392,rolling
+2026,R2,dir_poisson,126,107,113.48177711641814,rolling
+2026,other academic,dir_poisson,1016,254,349.86341587464784,rolling
+2026,non-academic,dir_poisson,1942,204,377.11559116678814,rolling
+2026,academic,dir_multinomial,1288,507,609.0503354629965,rolling
+2026,R2,dir_multinomial,126,107,113.48705877006333,rolling
+2026,other academic,dir_multinomial,1016,254,349.91397263969304,rolling
+2026,non-academic,dir_multinomial,1942,204,377.17900858495085,rolling
+2026,academic,div_poisson,1288,507,576.6183672411101,rolling
+2026,R2,div_poisson,126,107,112.27933457919028,rolling
+2026,other academic,div_poisson,1016,254,318.644261616951,rolling
+2026,non-academic,div_poisson,1942,204,292.8582160058668,rolling
+2026,academic,prog_poisson,1288,507,575.7469112506546,rolling
+2026,R2,prog_poisson,126,107,110.80675794215065,rolling
+2026,other academic,prog_poisson,1016,254,319.2793938063246,rolling
+2026,non-academic,prog_poisson,1942,204,327.3552056385547,rolling
+2026,academic,project_mc,1288,507,596.84,rolling
+2026,R2,project_mc,126,107,112.92999999999999,rolling
+2026,other academic,project_mc,1016,254,338.31,rolling
+2026,non-academic,project_mc,1942,204,369.97,rolling
+2015,academic,dir_poisson,1121,633,671.5020208866933,frozen_h1
+2015,R2,dir_poisson,123,118,116.01094946612044,frozen_h1
+2015,other academic,dir_poisson,852,369,409.49642989981675,frozen_h1
+2015,non-academic,dir_poisson,1845,361,660.8504812085785,frozen_h1
+2015,academic,prog_poisson,1121,633,655.0428243283325,frozen_h1
+2015,R2,prog_poisson,123,118,115.16574643819493,frozen_h1
+2015,other academic,prog_poisson,852,369,393.8838635203671,frozen_h1
+2015,non-academic,prog_poisson,1845,361,566.7581235269452,frozen_h1
+2015,academic,project_mc,1121,633,664.9200000000001,frozen_h1
+2015,R2,project_mc,123,118,116.03,frozen_h1
+2015,other academic,project_mc,852,369,402.91,frozen_h1
+2015,non-academic,project_mc,1845,361,660.99,frozen_h1
+2016,academic,dir_poisson,1127,643,683.1875489919918,frozen_h1
+2016,R2,dir_poisson,126,118,117.15637992585764,frozen_h1
+2016,other academic,dir_poisson,855,379,420.03594541834633,frozen_h1
+2016,non-academic,dir_poisson,1852,360,683.8191385932414,frozen_h1
+2016,academic,prog_poisson,1127,643,661.541388527389,frozen_h1
+2016,R2,prog_poisson,126,118,115.83238794772377,frozen_h1
+2016,other academic,prog_poisson,855,379,399.7195712995533,frozen_h1
+2016,non-academic,prog_poisson,1852,360,619.7341248737459,frozen_h1
+2016,academic,project_mc,1127,643,675.8499999999999,frozen_h1
+2016,R2,project_mc,126,118,117.04,frozen_h1
+2016,other academic,project_mc,855,379,412.81000000000006,frozen_h1
+2016,non-academic,project_mc,1852,360,681.8199999999999,frozen_h1
+2017,academic,dir_poisson,1128,613,669.5499623657748,frozen_h1
+2017,R2,dir_poisson,125,117,116.12400261779138,frozen_h1
+2017,other academic,dir_poisson,857,350,407.4307303486953,frozen_h1
+2017,non-academic,dir_poisson,1895,328,636.8767641528937,frozen_h1
+2017,academic,prog_poisson,1128,613,652.1712650678368,frozen_h1
+2017,R2,prog_poisson,125,117,115.67537929637714,frozen_h1
+2017,other academic,prog_poisson,857,350,390.5008642659071,frozen_h1
+2017,non-academic,prog_poisson,1895,328,585.6026867118607,frozen_h1
+2017,academic,project_mc,1128,613,668.0799999999999,frozen_h1
+2017,R2,project_mc,125,117,115.83,frozen_h1
+2017,other academic,project_mc,857,350,406.25000000000006,frozen_h1
+2017,non-academic,project_mc,1895,328,633.14,frozen_h1
+2018,academic,dir_poisson,1142,670,685.4350892369773,frozen_h1
+2018,R2,dir_poisson,126,120,117.49495182034072,frozen_h1
+2018,other academic,dir_poisson,870,404,421.94247650173685,frozen_h1
+2018,non-academic,dir_poisson,1862,327,592.5198179931915,frozen_h1
+2018,academic,prog_poisson,1142,670,689.3772499411042,frozen_h1
+2018,R2,prog_poisson,126,120,117.15803620010709,frozen_h1
+2018,other academic,prog_poisson,870,404,426.2218317216791,frozen_h1
+2018,non-academic,prog_poisson,1862,327,578.6422118960486,frozen_h1
+2018,academic,project_mc,1142,670,688.88,frozen_h1
+2018,R2,project_mc,126,120,117.22999999999999,frozen_h1
+2018,other academic,project_mc,870,404,425.65000000000003,frozen_h1
+2018,non-academic,project_mc,1862,327,592.5699999999999,frozen_h1
+2019,academic,dir_poisson,1175,627,683.867793067127,frozen_h1
+2019,R2,dir_poisson,126,115,117.16415389795532,frozen_h1
+2019,other academic,dir_poisson,903,366,420.71030145786017,frozen_h1
+2019,non-academic,dir_poisson,1907,316,635.1341089438623,frozen_h1
+2019,academic,prog_poisson,1175,627,672.7110752049241,frozen_h1
+2019,R2,prog_poisson,126,115,116.8231220473626,frozen_h1
+2019,other academic,prog_poisson,903,366,409.89587226786836,frozen_h1
+2019,non-academic,prog_poisson,1907,316,641.582690287498,frozen_h1
+2019,academic,project_mc,1175,627,691.95,frozen_h1
+2019,R2,project_mc,126,115,117.25999999999999,frozen_h1
+2019,other academic,project_mc,903,366,428.69000000000005,frozen_h1
+2019,non-academic,project_mc,1907,316,636.97,frozen_h1
+2020,academic,dir_poisson,1186,661,714.6581421778508,frozen_h1
+2020,R2,dir_poisson,125,118,116.99761490291277,frozen_h1
+2020,other academic,dir_poisson,915,397,451.6629810023394,frozen_h1
+2020,non-academic,dir_poisson,1998,347,655.8201267875068,frozen_h1
+2020,academic,prog_poisson,1186,661,699.1865060306651,frozen_h1
+2020,R2,prog_poisson,125,118,117.28709432293815,frozen_h1
+2020,other academic,prog_poisson,915,397,435.9009497621124,frozen_h1
+2020,non-academic,prog_poisson,1998,347,659.0542862257482,frozen_h1
+2020,academic,project_mc,1186,661,712.9399999999999,frozen_h1
+2020,R2,project_mc,125,118,116.88,frozen_h1
+2020,other academic,project_mc,915,397,450.06,frozen_h1
+2020,non-academic,project_mc,1998,347,651.6400000000001,frozen_h1
+2021,academic,dir_poisson,1177,681,695.1294524745649,frozen_h1
+2021,R2,dir_poisson,125,117,116.54385736807502,frozen_h1
+2021,other academic,dir_poisson,906,418,432.6005289267771,frozen_h1
+2021,non-academic,dir_poisson,2039,304,669.9054791514235,frozen_h1
+2021,academic,prog_poisson,1177,681,688.0580568327965,frozen_h1
+2021,R2,prog_poisson,125,117,115.75862171271176,frozen_h1
+2021,other academic,prog_poisson,906,418,426.3110455186961,frozen_h1
+2021,non-academic,prog_poisson,2039,304,644.1657379142177,frozen_h1
+2021,academic,project_mc,1177,681,692.34,frozen_h1
+2021,R2,project_mc,125,117,116.00000000000001,frozen_h1
+2021,other academic,project_mc,906,418,430.38,frozen_h1
+2021,non-academic,project_mc,2039,304,664.21,frozen_h1
+2022,academic,dir_poisson,1187,692,716.5553680577871,frozen_h1
+2022,R2,dir_poisson,125,120,116.24825700202908,frozen_h1
+2022,other academic,dir_poisson,916,426,454.33363131397596,frozen_h1
+2022,non-academic,dir_poisson,2160,303,649.0168376148656,frozen_h1
+2022,academic,prog_poisson,1187,692,724.1154484574922,frozen_h1
+2022,R2,prog_poisson,125,120,116.21547379013344,frozen_h1
+2022,other academic,prog_poisson,916,426,461.9388128466048,frozen_h1
+2022,non-academic,prog_poisson,2160,303,613.0438625055983,frozen_h1
+2022,academic,project_mc,1187,692,710.92,frozen_h1
+2022,R2,project_mc,125,120,115.72999999999999,frozen_h1
+2022,other academic,project_mc,916,426,449.23,frozen_h1
+2022,non-academic,project_mc,2160,303,643.5899999999999,frozen_h1
+2023,academic,dir_poisson,1198,688,711.1205524936636,frozen_h1
+2023,R2,dir_poisson,127,122,117.82405254472646,frozen_h1
+2023,other academic,dir_poisson,925,420,447.31979531747663,frozen_h1
+2023,non-academic,dir_poisson,2166,318,694.4471973701505,frozen_h1
+2023,academic,prog_poisson,1198,688,692.2955072266665,frozen_h1
+2023,R2,prog_poisson,127,122,117.75239632981737,frozen_h1
+2023,other academic,prog_poisson,925,420,428.5724268742304,frozen_h1
+2023,non-academic,prog_poisson,2166,318,588.0936995195192,frozen_h1
+2023,academic,project_mc,1198,688,706.38,frozen_h1
+2023,R2,project_mc,127,122,117.7,frozen_h1
+2023,other academic,project_mc,925,420,442.68000000000006,frozen_h1
+2023,non-academic,project_mc,2166,318,673.1600000000001,frozen_h1
+2024,academic,dir_poisson,1228,711,728.8000168072099,frozen_h1
+2024,R2,dir_poisson,127,119,119.36900106625994,frozen_h1
+2024,other academic,dir_poisson,955,446,463.45799419403886,frozen_h1
+2024,non-academic,dir_poisson,2162,291,677.5559415005846,frozen_h1
+2024,academic,prog_poisson,1228,711,721.993390806045,frozen_h1
+2024,R2,prog_poisson,127,119,119.69927744058211,frozen_h1
+2024,other academic,prog_poisson,955,446,456.3312258808652,frozen_h1
+2024,non-academic,prog_poisson,2162,291,625.0121491516227,frozen_h1
+2024,academic,project_mc,1228,711,722.61,frozen_h1
+2024,R2,project_mc,127,119,119.44999999999999,frozen_h1
+2024,other academic,project_mc,955,446,457.21000000000004,frozen_h1
+2024,non-academic,project_mc,2162,291,661.1700000000001,frozen_h1
+2025,academic,dir_poisson,1289,630,664.8309340510607,frozen_h1
+2025,R2,dir_poisson,127,118,116.3680188675907,frozen_h1
+2025,other academic,dir_poisson,1016,366,402.54221999047377,frozen_h1
+2025,non-academic,dir_poisson,2127,246,539.1277606193166,frozen_h1
+2025,academic,prog_poisson,1289,630,666.635554261982,frozen_h1
+2025,R2,prog_poisson,127,118,115.08068574132425,frozen_h1
+2025,other academic,prog_poisson,1016,366,405.6123766415685,frozen_h1
+2025,non-academic,prog_poisson,2127,246,468.1594883189963,frozen_h1
+2025,academic,project_mc,1289,630,667.4000000000001,frozen_h1
+2025,R2,project_mc,127,118,116.62999999999998,frozen_h1
+2025,other academic,project_mc,1016,366,404.83,frozen_h1
+2025,non-academic,project_mc,2127,246,532.1600000000001,frozen_h1
+2016,academic,dir_poisson,1121,633,679.7088150940615,frozen_h2
+2016,R2,dir_poisson,123,117,116.05613646627444,frozen_h2
+2016,other academic,dir_poisson,852,370,417.6592453138995,frozen_h2
+2016,non-academic,dir_poisson,1845,279,719.6637815069907,frozen_h2
+2016,academic,prog_poisson,1121,633,656.131039456576,frozen_h2
+2016,R2,prog_poisson,123,117,115.0079793726157,frozen_h2
+2016,other academic,prog_poisson,852,370,395.13261037853835,frozen_h2
+2016,non-academic,prog_poisson,1845,279,615.1461581373219,frozen_h2
+2016,academic,project_mc,1121,633,668.96,frozen_h2
+2016,R2,project_mc,123,117,115.72000000000001,frozen_h2
+2016,other academic,project_mc,852,370,407.25,frozen_h2
+2016,non-academic,project_mc,1845,279,715.59,frozen_h2
+2017,academic,dir_poisson,1127,613,670.9233839546492,frozen_h2
+2017,R2,dir_poisson,126,117,116.55931172459988,frozen_h2
+2017,other academic,dir_poisson,855,350,408.3702698049958,frozen_h2
+2017,non-academic,dir_poisson,1852,247,660.5233455664533,frozen_h2
+2017,academic,prog_poisson,1127,613,638.0179995823034,frozen_h2
+2017,R2,prog_poisson,126,117,115.25760513187687,frozen_h2
+2017,other academic,prog_poisson,855,350,376.77050697943037,frozen_h2
+2017,non-academic,prog_poisson,1852,247,581.2654997649074,frozen_h2
+2017,academic,project_mc,1127,613,663.4,frozen_h2
+2017,R2,project_mc,126,117,116.47999999999999,frozen_h2
+2017,other academic,project_mc,855,350,400.93000000000006,frozen_h2
+2017,non-academic,project_mc,1852,247,659.83,frozen_h2
+2018,academic,dir_poisson,1128,659,684.8308556669479,frozen_h2
+2018,R2,dir_poisson,125,120,116.79397389013052,frozen_h2
+2018,other academic,dir_poisson,857,393,422.03990923903154,frozen_h2
+2018,non-academic,dir_poisson,1895,259,617.1767151558361,frozen_h2
+2018,academic,prog_poisson,1128,659,684.0674047856218,frozen_h2
+2018,R2,prog_poisson,125,120,116.15190683860277,frozen_h2
+2018,other academic,prog_poisson,857,393,421.9189116332002,frozen_h2
+2018,non-academic,prog_poisson,1895,259,579.3579284045252,frozen_h2
+2018,academic,project_mc,1128,659,686.53,frozen_h2
+2018,R2,project_mc,125,120,116.87,frozen_h2
+2018,other academic,project_mc,857,393,423.65999999999997,frozen_h2
+2018,non-academic,project_mc,1895,259,615.1200000000001,frozen_h2
+2019,academic,dir_poisson,1142,624,668.4664565961675,frozen_h2
+2019,R2,dir_poisson,126,115,116.57998335428263,frozen_h2
+2019,other academic,dir_poisson,870,363,405.89069217257287,frozen_h2
+2019,non-academic,dir_poisson,1862,256,636.4495739296148,frozen_h2
+2019,academic,prog_poisson,1142,624,656.8163933112598,frozen_h2
+2019,R2,prog_poisson,126,115,116.0347411567932,frozen_h2
+2019,other academic,prog_poisson,870,363,394.78910278335684,frozen_h2
+2019,non-academic,prog_poisson,1862,256,635.34757615085,frozen_h2
+2019,academic,project_mc,1142,624,677.22,frozen_h2
+2019,R2,project_mc,126,115,116.77000000000001,frozen_h2
+2019,other academic,project_mc,870,363,414.45000000000005,frozen_h2
+2019,non-academic,project_mc,1862,256,636.3700000000001,frozen_h2
+2020,academic,dir_poisson,1175,653,709.8636224770846,frozen_h2
+2020,R2,dir_poisson,126,117,118.2961501329113,frozen_h2
+2020,other academic,dir_poisson,903,390,445.57011931257375,frozen_h2
+2020,non-academic,dir_poisson,1907,292,655.232145440885,frozen_h2
+2020,academic,prog_poisson,1175,653,691.7046080066773,frozen_h2
+2020,R2,prog_poisson,126,117,118.02534055330973,frozen_h2
+2020,other academic,prog_poisson,903,390,427.68235466040767,frozen_h2
+2020,non-academic,prog_poisson,1907,292,660.6738630724956,frozen_h2
+2020,academic,project_mc,1175,653,709.52,frozen_h2
+2020,R2,project_mc,126,117,118.28,frozen_h2
+2020,other academic,project_mc,903,390,445.25,frozen_h2
+2020,non-academic,project_mc,1907,292,654.56,frozen_h2
+2021,academic,dir_poisson,1186,681,697.2869944021003,frozen_h2
+2021,R2,dir_poisson,125,117,116.06736531922223,frozen_h2
+2021,other academic,dir_poisson,915,418,435.2259104248616,frozen_h2
+2021,non-academic,dir_poisson,1998,282,664.0208562799448,frozen_h2
+2021,academic,prog_poisson,1186,681,687.8307825512268,frozen_h2
+2021,R2,prog_poisson,125,117,115.87057658018793,frozen_h2
+2021,other academic,prog_poisson,915,418,425.9646835762545,frozen_h2
+2021,non-academic,prog_poisson,1998,282,633.554653273692,frozen_h2
+2021,academic,project_mc,1186,681,693.9000000000001,frozen_h2
+2021,R2,project_mc,125,117,115.73,frozen_h2
+2021,other academic,project_mc,915,418,432.19000000000005,frozen_h2
+2021,non-academic,project_mc,1998,282,661.34,frozen_h2
+2022,academic,dir_poisson,1177,690,702.7175223421435,frozen_h2
+2022,R2,dir_poisson,125,122,116.4281434068082,frozen_h2
+2022,other academic,dir_poisson,906,422,440.31613417262093,frozen_h2
+2022,non-academic,dir_poisson,2039,293,639.9591604199325,frozen_h2
+2022,academic,prog_poisson,1177,690,708.240412054427,frozen_h2
+2022,R2,prog_poisson,125,122,115.6462557598708,frozen_h2
+2022,other academic,prog_poisson,906,422,446.6212597905852,frozen_h2
+2022,non-academic,prog_poisson,2039,293,607.7369392780926,frozen_h2
+2022,academic,project_mc,1177,690,695.89,frozen_h2
+2022,R2,project_mc,125,122,115.96,frozen_h2
+2022,other academic,project_mc,906,422,433.99,frozen_h2
+2022,non-academic,project_mc,2039,293,632.95,frozen_h2
+2023,academic,dir_poisson,1187,673,708.2737204925071,frozen_h2
+2023,R2,dir_poisson,125,120,116.18547844725317,frozen_h2
+2023,other academic,dir_poisson,916,407,446.11469284983343,frozen_h2
+2023,non-academic,dir_poisson,2160,309,709.2278225957992,frozen_h2
+2023,academic,prog_poisson,1187,673,688.067788461118,frozen_h2
+2023,R2,prog_poisson,125,120,115.84000755700664,frozen_h2
+2023,other academic,prog_poisson,916,407,426.25842831202146,frozen_h2
+2023,non-academic,prog_poisson,2160,309,652.948712056306,frozen_h2
+2023,academic,project_mc,1187,673,700.6800000000001,frozen_h2
+2023,R2,project_mc,125,120,115.83999999999999,frozen_h2
+2023,other academic,project_mc,916,407,438.93000000000006,frozen_h2
+2023,non-academic,project_mc,2160,309,690.0,frozen_h2
+2024,academic,dir_poisson,1198,707,716.503884068389,frozen_h2
+2024,R2,dir_poisson,127,119,117.67462567615425,frozen_h2
+2024,other academic,dir_poisson,925,442,452.85789757541806,frozen_h2
+2024,non-academic,dir_poisson,2166,271,706.0188264700361,frozen_h2
+2024,academic,prog_poisson,1198,707,709.1660147680032,frozen_h2
+2024,R2,prog_poisson,127,119,117.47086624778089,frozen_h2
+2024,other academic,prog_poisson,925,442,445.72904901093204,frozen_h2
+2024,non-academic,prog_poisson,2166,271,642.5100562339195,frozen_h2
+2024,academic,project_mc,1198,707,707.27,frozen_h2
+2024,R2,project_mc,127,119,116.94000000000001,frozen_h2
+2024,other academic,project_mc,925,442,444.38,frozen_h2
+2024,non-academic,project_mc,2166,271,680.74,frozen_h2
+2026,academic,dir_poisson,1289,509,601.0204498506887,frozen_h2
+2026,R2,dir_poisson,127,107,112.42632071273658,frozen_h2
+2026,other academic,dir_poisson,1016,256,342.8982685466185,frozen_h2
+2026,non-academic,dir_poisson,2127,199,400.59159972755924,frozen_h2
+2026,academic,prog_poisson,1289,509,573.4714303922017,frozen_h2
+2026,R2,prog_poisson,127,107,109.6540472822782,frozen_h2
+2026,other academic,prog_poisson,1016,256,318.1450814607798,frozen_h2
+2026,non-academic,prog_poisson,2127,199,340.43837646548803,frozen_h2
+2026,academic,project_mc,1289,509,589.95,frozen_h2
+2026,R2,project_mc,127,107,112.32999999999998,frozen_h2
+2026,other academic,project_mc,1016,256,331.98,frozen_h2
+2026,non-academic,project_mc,2127,199,389.08000000000004,frozen_h2

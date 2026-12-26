@@ -1,0 +1,68 @@
+\begin{table}[H]
+\centering
+\caption{Volume benchmarks. Rolling base: institution shares from $t-4,\dots,t-1$. Frozen base: shares from FY2021--2024 for both FY2025 (one year ahead) and FY2026 (two years ahead), calibrated on historical windows with the same horizon. Poisson: $P_{it}=1-\exp(-\sum_u q_{ut}\lambda_{iu})$ over directorates, divisions or programmes $u$ (awards in units absent from the base are spread over the directorate). The frozen base defines its population by awards in FY2021--2024 rather than in the four years before each outcome, so its observed counts differ slightly from the rolling ones. Multinomial: $P_{it}=1-\prod_d(1-p_{id})^{N_{dt}}$. Projects resampled: in each directorate, as many base-period projects as it funded in $t$ are drawn with replacement, keeping the membership of collaborative projects (100 draws). Calibrated expectation: expectation times the mean observed/expected ratio of the historical years; $z$: standardized log ratio; $p$: two-sided predictive $t$ test with $z/\sqrt{1+1/n}$ and $n-1$ degrees of freedom; rank $p$: $(1+\#\{|z_s|\ge|z|\})/(n+1)$.}
+\label{tab:s18}
+\small
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight}
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Base & Benchmark & Group & FY & Obs. & Calibrated exp. & Excess & $z$ & df & $p$ & Rank $p$ \\
+\midrule
+Frozen base, 1 yr & Directorate, Poisson & R2 & 2025 & 118 & 117.7 & 0.3\% & 0.18 & 9 & 0.866 & 0.91 \\
+Frozen base, 1 yr & Directorate, Poisson & Other academic & 2025 & 366 & 369.0 & $-$0.8\% & $-$0.18 & 9 & 0.865 & 1.00 \\
+Frozen base, 1 yr & Directorate, Poisson & Academic & 2025 & 630 & 631.9 & $-$0.3\% & $-$0.11 & 9 & 0.920 & 1.00 \\
+Frozen base, 1 yr & Programme, Poisson & R2 & 2025 & 118 & 116.7 & 1.1\% & 0.68 & 9 & 0.535 & 0.45 \\
+Frozen base, 1 yr & Programme, Poisson & Other academic & 2025 & 366 & 380.8 & $-$3.9\% & $-$1.11 & 9 & 0.318 & 0.55 \\
+Frozen base, 1 yr & Programme, Poisson & Academic & 2025 & 630 & 643.3 & $-$2.1\% & $-$0.94 & 9 & 0.394 & 0.45 \\
+Frozen base, 1 yr & Projects resampled & R2 & 2025 & 118 & 118.1 & $-$0.1\% & $-$0.05 & 9 & 0.962 & 1.00 \\
+Frozen base, 1 yr & Projects resampled & Other academic & 2025 & 366 & 373.0 & $-$1.9\% & $-$0.40 & 9 & 0.715 & 0.82 \\
+Frozen base, 1 yr & Projects resampled & Academic & 2025 & 630 & 636.6 & $-$1.0\% & $-$0.35 & 9 & 0.749 & 0.82 \\
+Frozen base, 2 yr & Directorate, Poisson & R2 & 2026 & 107 & 113.8 & $-$6.0\% & $-$3.13 & 8 & 0.018 & 0.10 \\
+Frozen base, 2 yr & Directorate, Poisson & Other academic & 2026 & 256 & 314.1 & $-$18.5\% & $-$4.46 & 8 & 0.003 & 0.10 \\
+Frozen base, 2 yr & Directorate, Poisson & Academic & 2026 & 509 & 571.2 & $-$10.9\% & $-$3.98 & 8 & 0.005 & 0.10 \\
+Frozen base, 2 yr & Programme, Poisson & R2 & 2026 & 107 & 111.6 & $-$4.1\% & $-$2.07 & 8 & 0.085 & 0.10 \\
+Frozen base, 2 yr & Programme, Poisson & Other academic & 2026 & 256 & 300.4 & $-$14.8\% & $-$5.63 & 8 & $6.9\times10^{-4}$ & 0.10 \\
+Frozen base, 2 yr & Programme, Poisson & Academic & 2026 & 509 & 555.7 & $-$8.4\% & $-$4.88 & 8 & 0.002 & 0.10 \\
+Frozen base, 2 yr & Projects resampled & R2 & 2026 & 107 & 114.0 & $-$6.1\% & $-$2.99 & 8 & 0.022 & 0.10 \\
+Frozen base, 2 yr & Projects resampled & Other academic & 2026 & 256 & 306.7 & $-$16.5\% & $-$3.67 & 8 & 0.008 & 0.10 \\
+Frozen base, 2 yr & Projects resampled & Academic & 2026 & 509 & 563.8 & $-$9.7\% & $-$3.21 & 8 & 0.016 & 0.10 \\
+Rolling base & Directorate, multinomial & R2 & 2025 & 118 & 117.7 & 0.3\% & 0.18 & 9 & 0.866 & 0.91 \\
+Rolling base & Directorate, multinomial & R2 & 2026 & 107 & 114.7 & $-$6.7\% & $-$4.37 & 9 & 0.002 & 0.09 \\
+Rolling base & Directorate, multinomial & Other academic & 2025 & 366 & 369.0 & $-$0.8\% & $-$0.18 & 9 & 0.864 & 1.00 \\
+Rolling base & Directorate, multinomial & Other academic & 2026 & 254 & 320.7 & $-$20.8\% & $-$5.31 & 9 & $6.8\times10^{-4}$ & 0.09 \\
+Rolling base & Directorate, multinomial & Academic & 2025 & 630 & 631.9 & $-$0.3\% & $-$0.11 & 9 & 0.919 & 1.00 \\
+Rolling base & Directorate, multinomial & Academic & 2026 & 507 & 578.8 & $-$12.4\% & $-$4.91 & 9 & 0.001 & 0.09 \\
+Rolling base & Directorate, Poisson & R2 & 2025 & 118 & 117.7 & 0.3\% & 0.18 & 9 & 0.866 & 0.91 \\
+Rolling base & Directorate, Poisson & R2 & 2026 & 107 & 114.7 & $-$6.7\% & $-$4.37 & 9 & 0.002 & 0.09 \\
+Rolling base & Directorate, Poisson & Other academic & 2025 & 366 & 369.0 & $-$0.8\% & $-$0.18 & 9 & 0.865 & 1.00 \\
+Rolling base & Directorate, Poisson & Other academic & 2026 & 254 & 320.7 & $-$20.8\% & $-$5.31 & 9 & $6.8\times10^{-4}$ & 0.09 \\
+Rolling base & Directorate, Poisson & Academic & 2025 & 630 & 631.9 & $-$0.3\% & $-$0.11 & 9 & 0.920 & 1.00 \\
+Rolling base & Directorate, Poisson & Academic & 2026 & 507 & 578.8 & $-$12.4\% & $-$4.91 & 9 & 0.001 & 0.09 \\
+Rolling base & Division, Poisson & R2 & 2025 & 118 & 117.1 & 0.8\% & 0.42 & 9 & 0.695 & 0.64 \\
+Rolling base & Division, Poisson & R2 & 2026 & 107 & 114.0 & $-$6.2\% & $-$3.49 & 9 & 0.009 & 0.09 \\
+Rolling base & Division, Poisson & Other academic & 2025 & 366 & 381.6 & $-$4.1\% & $-$0.72 & 9 & 0.508 & 0.55 \\
+Rolling base & Division, Poisson & Other academic & 2026 & 254 & 300.0 & $-$15.3\% & $-$2.88 & 9 & 0.023 & 0.09 \\
+Rolling base & Division, Poisson & Academic & 2025 & 630 & 644.6 & $-$2.3\% & $-$0.62 & 9 & 0.567 & 0.55 \\
+Rolling base & Division, Poisson & Academic & 2026 & 507 & 557.7 & $-$9.1\% & $-$2.59 & 9 & 0.035 & 0.09 \\
+Rolling base & Programme, Poisson & R2 & 2025 & 118 & 116.7 & 1.1\% & 0.68 & 9 & 0.535 & 0.45 \\
+Rolling base & Programme, Poisson & R2 & 2026 & 107 & 112.4 & $-$4.8\% & $-$3.02 & 9 & 0.018 & 0.09 \\
+Rolling base & Programme, Poisson & Other academic & 2025 & 366 & 380.8 & $-$3.9\% & $-$1.11 & 9 & 0.318 & 0.55 \\
+Rolling base & Programme, Poisson & Other academic & 2026 & 254 & 299.7 & $-$15.3\% & $-$4.64 & 9 & 0.002 & 0.09 \\
+Rolling base & Programme, Poisson & Academic & 2025 & 630 & 643.3 & $-$2.1\% & $-$0.94 & 9 & 0.394 & 0.45 \\
+Rolling base & Programme, Poisson & Academic & 2026 & 507 & 555.6 & $-$8.7\% & $-$4.12 & 9 & 0.003 & 0.09 \\
+Rolling base & Projects resampled & R2 & 2025 & 118 & 117.8 & 0.2\% & 0.10 & 9 & 0.930 & 0.91 \\
+Rolling base & Projects resampled & R2 & 2026 & 107 & 114.3 & $-$6.4\% & $-$4.14 & 9 & 0.003 & 0.09 \\
+Rolling base & Projects resampled & Other academic & 2025 & 366 & 373.8 & $-$2.1\% & $-$0.43 & 9 & 0.689 & 0.82 \\
+Rolling base & Projects resampled & Other academic & 2026 & 254 & 311.8 & $-$18.5\% & $-$4.23 & 9 & 0.003 & 0.09 \\
+Rolling base & Projects resampled & Academic & 2025 & 630 & 637.1 & $-$1.1\% & $-$0.37 & 9 & 0.733 & 0.82 \\
+Rolling base & Projects resampled & Academic & 2026 & 507 & 569.2 & $-$10.9\% & $-$3.84 & 9 & 0.005 & 0.09 \\
+Rolling base & Directorate, programmes without FY2026 awards removed & R2 & 2025 & 116 & 114.2 & 1.5\% & 0.91 & 9 & 0.407 & 0.36 \\
+Rolling base & Directorate, programmes without FY2026 awards removed & R2 & 2026 & 107 & 113.3 & $-$5.5\% & $-$3.41 & 9 & 0.010 & 0.09 \\
+Rolling base & Directorate, programmes without FY2026 awards removed & Other academic & 2025 & 294 & 312.5 & $-$5.9\% & $-$2.04 & 9 & 0.083 & 0.09 \\
+Rolling base & Directorate, programmes without FY2026 awards removed & Other academic & 2026 & 242 & 292.7 & $-$17.3\% & $-$6.36 & 9 & $1.9\times10^{-4}$ & 0.09 \\
+Rolling base & Directorate, programmes without FY2026 awards removed & Academic & 2025 & 556 & 570.9 & $-$2.6\% & $-$1.42 & 9 & 0.207 & 0.18 \\
+Rolling base & Directorate, programmes without FY2026 awards removed & Academic & 2026 & 495 & 549.1 & $-$9.8\% & $-$5.57 & 9 & $4.9\times10^{-4}$ & 0.09 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

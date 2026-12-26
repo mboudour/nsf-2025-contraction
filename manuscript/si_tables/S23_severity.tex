@@ -1,0 +1,53 @@
+\begin{table}[H]
+\centering
+\caption{Severity of the contraction, predicted probabilities and logit models (frozen design). Severity is one minus the institution's base-window directorate shares weighted by each directorate's volume factor (mean 0.19 in FY2025 and 0.42 in FY2026; within-year standard deviations 0.11 and 0.07; near zero in most earlier years). It is defined for the 60,620 of 68,596 institution-years with an award in the four base years that define the shares (3,416 rows in each contraction year). Pooled: severity and its interactions with horizon--year fixed effects; year-specific network slopes: adds interactions of both network terms with every horizon--year; FY2025--26 rows only: contraction rows with year-specific network slopes. Predicted: difference in the probability of a new award between three and one recurring partners (model with recurring and non-recurring partners). Logit: same controls, average marginal effects (AME) of log strong-tie partners by period, differences with delta-method standard errors; standard errors clustered by institution.}
+\label{tab:s23}
+\small
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight}
+\begin{tabular}{llrrr}
+\toprule
+Sample & Term & Estimate (s.e.) & $p$ & $N$ \\
+\midrule
+All, pooled & Severity $\times$ strong-tie partners (log) & 0.190 (0.032) & $4.6\times10^{-9}$ & 60,620 \\
+All, pooled & Severity $\times$ distinct partners (log) & $-$0.110 (0.022) & $3.9\times10^{-7}$ & 60,620 \\
+All, year-specific network slopes & Severity $\times$ strong-tie partners (log) & 0.063 (0.092) & 0.490 & 60,620 \\
+All, year-specific network slopes & Severity $\times$ distinct partners (log) & $-$0.035 (0.046) & 0.446 & 60,620 \\
+All, FY2025--26 rows only & Severity $\times$ strong-tie partners (log) & 0.204 (0.214) & 0.341 & 6,832 \\
+All, FY2025--26 rows only & Severity $\times$ distinct partners (log) & $-$0.106 (0.113) & 0.352 & 6,832 \\
+Non-R1, pooled & Severity $\times$ strong-tie partners (log) & 0.157 (0.053) & 0.003 & 57,846 \\
+Non-R1, pooled & Severity $\times$ distinct partners (log) & $-$0.113 (0.023) & $1.4\times10^{-6}$ & 57,846 \\
+Non-R1, year-specific network slopes & Severity $\times$ strong-tie partners (log) & 0.095 (0.140) & 0.499 & 57,846 \\
+Non-R1, year-specific network slopes & Severity $\times$ distinct partners (log) & $-$0.035 (0.048) & 0.457 & 57,846 \\
+Non-R1, FY2025--26 rows only & Severity $\times$ strong-tie partners (log) & 0.277 (0.305) & 0.364 & 6,540 \\
+Non-R1, FY2025--26 rows only & Severity $\times$ distinct partners (log) & $-$0.120 (0.115) & 0.297 & 6,540 \\
+Academic, pooled & Severity $\times$ strong-tie partners (log) & 0.104 (0.034) & 0.002 & 22,446 \\
+Academic, pooled & Severity $\times$ distinct partners (log) & $-$0.009 (0.025) & 0.718 & 22,446 \\
+Academic, year-specific network slopes & Severity $\times$ strong-tie partners (log) & 0.009 (0.105) & 0.930 & 22,446 \\
+Academic, year-specific network slopes & Severity $\times$ distinct partners (log) & $-$0.050 (0.063) & 0.426 & 22,446 \\
+Academic, FY2025--26 rows only & Severity $\times$ strong-tie partners (log) & $-$0.076 (0.243) & 0.753 & 2,578 \\
+Academic, FY2025--26 rows only & Severity $\times$ distinct partners (log) & 0.151 (0.172) & 0.378 & 2,578 \\
+Predicted & 3 vs 1 recurring partners, historical (h=2) & $-$0.014 (0.005) &  &  \\
+Predicted & 3 vs 1 recurring partners, FY2025 & $-$0.008 (0.014) &  &  \\
+Predicted & 3 vs 1 recurring partners, FY2026 & 0.033 (0.015) &  &  \\
+Logit, all (R1 uninformative) & AME of strong ties, historical h=1 & $-$0.023 (0.012) &  & 32,319 \\
+Logit, all (R1 uninformative) & AME of strong ties, historical h=2 & $-$0.029 (0.014) &  & 28,511 \\
+Logit, all (R1 uninformative) & AME of strong ties, FY2025 & $-$0.040 (0.023) &  & 3,883 \\
+Logit, all (R1 uninformative) & AME of strong ties, FY2026 & $-$0.005 (0.018) &  & 3,883 \\
+Logit, all (R1 uninformative) & AME of strong ties, FY2025 - historical h=1 & $-$0.017 (0.026) & 0.519 &  \\
+Logit, all (R1 uninformative) & AME of strong ties, FY2026 - historical h=2 & 0.024 (0.022) & 0.283 &  \\
+Logit, all (R1 uninformative) & AME of strong ties, FY2026 - FY2025 & 0.035 (0.029) & 0.230 &  \\
+Logit, all (R1 uninformative) & Strong ties $\times$ FY2025 (log odds) & $-$0.232 (0.284) & 0.413 & 68,596 \\
+Logit, all (R1 uninformative) & Strong ties $\times$ FY2026 (log odds) & 0.222 (0.283) & 0.433 & 68,596 \\
+Logit, academic & AME of strong ties, historical h=1 & $-$0.018 (0.020) &  & 11,209 \\
+Logit, academic & AME of strong ties, historical h=2 & $-$0.017 (0.024) &  & 9,914 \\
+Logit, academic & AME of strong ties, FY2025 & $-$0.069 (0.044) &  & 1,339 \\
+Logit, academic & AME of strong ties, FY2026 & $-$0.050 (0.033) &  & 1,339 \\
+Logit, academic & AME of strong ties, FY2025 - historical h=1 & $-$0.051 (0.049) & 0.293 &  \\
+Logit, academic & AME of strong ties, FY2026 - historical h=2 & $-$0.033 (0.039) & 0.398 &  \\
+Logit, academic & AME of strong ties, FY2026 - FY2025 & 0.019 (0.054) & 0.732 &  \\
+Logit, academic & Strong ties $\times$ FY2025 (log odds) & $-$0.390 (0.358) & 0.276 & 23,801 \\
+Logit, academic & Strong ties $\times$ FY2026 (log odds) & $-$0.348 (0.336) & 0.300 & 23,801 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

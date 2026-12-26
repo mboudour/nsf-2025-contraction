@@ -1,0 +1,24 @@
+S rows: 68596 with severity: 60620 missing severity (no award in the four base years used for shares): 7976
+S rows by period with severity: {'c25': 3416, 'c26': 3416, 'hist': 53788}
+S severity SD within FY2025 / FY2026 rows (all): 0.108 0.071
+S severity SD within FY2025 / FY2026 rows (nonR1): 0.11 0.072
+S severity SD within FY2025 / FY2026 rows (academic): 0.077 0.066
+  sample                  spec       term     est     se      p  nobs
+     all                pooled sev_strong  0.1903 0.0324 0.0000 60620
+     all                pooled   sev_dist -0.1102 0.0217 0.0000 60620
+     all           year_slopes sev_strong  0.0632 0.0915 0.4900 60620
+     all           year_slopes   sev_dist -0.0354 0.0465 0.4463 60620
+     all contraction_rows_only sev_strong  0.2041 0.2141 0.3405  6832
+     all contraction_rows_only   sev_dist -0.1055 0.1134 0.3521  6832
+   nonR1                pooled sev_strong  0.1569 0.0531 0.0032 57846
+   nonR1                pooled   sev_dist -0.1134 0.0235 0.0000 57846
+   nonR1           year_slopes sev_strong  0.0946 0.1398 0.4988 57846
+   nonR1           year_slopes   sev_dist -0.0354 0.0477 0.4571 57846
+   nonR1 contraction_rows_only sev_strong  0.2768 0.3052 0.3644  6540
+   nonR1 contraction_rows_only   sev_dist -0.1199 0.1149 0.2965  6540
+academic                pooled sev_strong  0.1036 0.0336 0.0021 22446
+academic                pooled   sev_dist -0.0091 0.0252 0.7183 22446
+academic           year_slopes sev_strong  0.0092 0.1046 0.9300 22446
+academic           year_slopes   sev_dist -0.0501 0.0629 0.4257 22446
+academic contraction_rows_only sev_strong -0.0763 0.2427 0.7534  2578
+academic contraction_rows_only   sev_dist  0.1515 0.1717 0.3778  2578

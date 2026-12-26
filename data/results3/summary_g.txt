@@ -1,0 +1,39 @@
+
+G logit, frozen design, AMEs of log strong-tie partners:
+        sample                    quantity     est     se       n      p
+           all          AME historical h=1 -0.0229 0.0121 32319.0    NaN
+           all          AME historical h=2 -0.0288 0.0136 28511.0    NaN
+           all                  AME FY2025 -0.0399 0.0227  3883.0    NaN
+           all                  AME FY2026 -0.0047 0.0182  3883.0    NaN
+           all AME FY2025 - historical h=1 -0.0171 0.0265     NaN 0.5190
+           all AME FY2026 - historical h=2  0.0241 0.0225     NaN 0.2832
+           all         AME FY2026 - FY2025  0.0353 0.0294     NaN 0.2305
+           all        log-odds c25_lstrong -0.2323 0.2841 68596.0 0.4135
+           all        log-odds c26_lstrong  0.2222 0.2834 68596.0 0.4329
+         nonR1          AME historical h=1 -0.0239    NaN 31005.0    NaN
+         nonR1          AME historical h=2 -0.0300    NaN 27343.0    NaN
+         nonR1                  AME FY2025 -0.0415 0.0237  3737.0    NaN
+         nonR1                  AME FY2026 -0.0049    NaN  3737.0    NaN
+         nonR1 AME FY2025 - historical h=1 -0.0177 0.1018     NaN 0.8623
+         nonR1 AME FY2026 - historical h=2  0.0251    NaN     NaN    NaN
+         nonR1         AME FY2026 - FY2025  0.0367 0.0304     NaN 0.2282
+         nonR1        log-odds c25_lstrong -0.2323 0.2841 65822.0 0.4135
+         nonR1        log-odds c26_lstrong  0.2222 0.2834 65822.0 0.4329
+      academic          AME historical h=1 -0.0178 0.0198 11209.0    NaN
+      academic          AME historical h=2 -0.0173 0.0237  9914.0    NaN
+      academic                  AME FY2025 -0.0688 0.0436  1339.0    NaN
+      academic                  AME FY2026 -0.0503 0.0329  1339.0    NaN
+      academic AME FY2025 - historical h=1 -0.0511 0.0486     NaN 0.2933
+      academic AME FY2026 - historical h=2 -0.0330 0.0391     NaN 0.3982
+      academic         AME FY2026 - FY2025  0.0185 0.0542     NaN 0.7324
+      academic        log-odds c25_lstrong -0.3901 0.3578 23801.0 0.2756
+      academic        log-odds c26_lstrong -0.3476 0.3356 23801.0 0.3002
+academic_nonR1          AME historical h=1 -0.0201    NaN  9895.0    NaN
+academic_nonR1          AME historical h=2 -0.0196    NaN  8746.0    NaN
+academic_nonR1                  AME FY2025 -0.0773 0.0417  1193.0    NaN
+academic_nonR1                  AME FY2026 -0.0565    NaN  1193.0    NaN
+academic_nonR1 AME FY2025 - historical h=1 -0.0572 0.0511     NaN 0.2636
+academic_nonR1 AME FY2026 - historical h=2 -0.0368    NaN     NaN    NaN
+academic_nonR1         AME FY2026 - FY2025  0.0208    NaN     NaN    NaN
+academic_nonR1        log-odds c25_lstrong -0.3901 0.3579 21027.0 0.2756
+academic_nonR1        log-odds c26_lstrong -0.3476 0.3356 21027.0 0.3003

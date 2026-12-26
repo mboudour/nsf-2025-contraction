@@ -13,8 +13,12 @@
 2. NSF's 2025 terminated-awards list (official CSV) -> `terminated` flag.
    Validation: termination rate of flagged vs unflagged awards that were
    active in 2025 (awarded FY2021-FY2024), with odds ratio and Fisher test.
-3. Topic model: NMF (K topics) on TF-IDF of title + abstract for all awards;
-   dominant topic and its weight per award, top terms per topic.
+3. Topic model: NMF (K topics) on TF-IDF of title + abstract. Revision:
+   vocabulary and topics are fitted on awards made before FY2025 only, then
+   applied to every award, so topics do not depend on the contraction years.
+   DEI terms are counted as distinct concepts (e.g. "hispanic" and
+   "hispanic-serving" count once). Validation uses awards actually active
+   when the terminations were made (start <= May 2025, end >= April 2025).
 
 Input : data/processed/awards_analysis.parquet   (Step 3)
 Output: data/processed/award_topics.parquet       id + flags + terminated + topic
@@ -55,7 +59,16 @@ DEI_TERMS = [
     r"indigenous", r"tribal", r"first[- ]generation", r"intersectional\w*", r"hbcus?",
     r"minority[- ]serving", r"hispanic[- ]serving",
 ]
-DEI_RE = [re.compile(rf"\b{t}\b", re.I) for t in DEI_TERMS]
+CONCEPTS = [
+    [r"diversity"], [r"equity", r"equitable"], [r"inclusion", r"inclusive", r"inclusivity"],
+    [r"under-?represented", r"underserved", r"marginali[sz]ed", r"historically excluded"],
+    [r"minorit(?:y|ies)", r"minority[- ]serving"], [r"broad(?:en|ening) participation"],
+    [r"bipoc", r"racial", r"racism", r"anti-?racis\w*"],
+    [r"hispanic", r"hispanic[- ]serving", r"latin[oax]s?"], [r"african[- ]americans?", r"hbcus?"],
+    [r"women in (?:stem|science|engineering|computing)", r"gender"], [r"lgbt\w*"],
+    [r"social justice"], [r"indigenous", r"tribal"], [r"first[- ]generation"], [r"intersectional\w*"],
+]
+DEI_RE = [re.compile(r"\b(?:" + "|".join(g) + r")\b", re.I) for g in CONCEPTS]
 MISINFO_RE = re.compile(r"\b(misinformation|disinformation|malinformation|mis/disinformation|"
                         r"fact[- ]check\w*|content moderation|fake news|information integrity)\b", re.I)
 EJ_RE = re.compile(r"\b(environmental justice|climate justice|energy justice|"
@@ -114,9 +127,13 @@ def main():
     vec = TfidfVectorizer(stop_words="english", min_df=20, max_df=0.3, max_features=30000,
                           ngram_range=(1, 2), token_pattern=r"(?u)\b[a-zA-Z][a-zA-Z\-]{2,}\b",
                           sublinear_tf=True, dtype=np.float32)
-    X = vec.fit_transform(clean)
+    pre = (a["fy"] <= 2024).to_numpy()
+    clean_pre = [c for c, k in zip(clean, pre) if k]
+    X_pre = vec.fit_transform(clean_pre)
     nmf = NMF(n_components=K, init="nndsvda", max_iter=400, random_state=0)
-    W = nmf.fit_transform(X)
+    nmf.fit(X_pre)
+    X = vec.transform(clean)
+    W = nmf.transform(X)
     terms = np.array(vec.get_feature_names_out())
     a["topic"] = W.argmax(axis=1)
     a["topic_w"] = W.max(axis=1) / np.maximum(W.sum(axis=1), 1e-12)
@@ -126,7 +143,7 @@ def main():
     tp["share_priority_sensitive"] = tp["topic"].map(a.groupby("topic")["priority_sensitive"].mean()).round(3)
     tp.to_csv(os.path.join(PROC, "topics.csv"), index=False)
 
-    keep = ["id", "fy", "project_id", "dirAbbr", "n_dei_terms", "dei", "misinfo", "env_justice",
+    keep = ["id", "fy", "project_id", "inst_key_c", "dirAbbr", "n_dei_terms", "dei", "misinfo", "env_justice",
             "climate", "priority_sensitive", "terminated", "topic", "topic_w"]
     out = a[keep]
     try:
@@ -148,8 +165,11 @@ def main():
     d = d[d["fy"] >= 2013]
     L.append(d.pivot_table(index="dirAbbr", columns="period", values="priority_sensitive",
                            aggfunc="mean").round(3).to_string())
-    act = a[a["fy"].between(2021, 2024)]
-    L.append("\nValidation on awards made FY2021-2024 (active when the terminations happened):")
+    sd = pd.to_datetime(a["startDate"]).fillna(pd.to_datetime(a["date"]))
+    ed = pd.to_datetime(a["expDate"])
+    act = a[(sd <= "2025-05-31") & (ed >= "2025-04-01")]
+    L.append(f"\nValidation on awards active in April-May 2025 (n={len(act)}; terminated among them "
+             f"{int(act['terminated'].sum())} of {int(a['terminated'].sum())}):")
     for c in ["dei", "misinfo", "env_justice", "climate", "priority_sensitive"]:
         tab = pd.crosstab(act[c], act["terminated"]).reindex(index=[False, True], columns=[False, True],
                                                              fill_value=0)

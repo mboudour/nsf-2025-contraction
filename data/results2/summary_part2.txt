@@ -1,0 +1,17 @@
+
+O hyperevent model, eligible groups: [{'events': 10577, 'eligible': 9747, 'share': 0.921527843433866}]
+      model                term    coef  coef_sd_draws     se  p_median
+  corrected                 act  1.9380         0.0151 0.0256    0.0000
+  corrected diff_p26_p25_subrep  0.0580         0.0524 0.1678    0.6007
+  corrected             p25_act -0.1016         0.0445 0.0878    0.1691
+  corrected          p25_subrep  0.2483         0.0277 0.1149    0.0219
+  corrected             p26_act -0.0606         0.0157 0.0967    0.4816
+  corrected          p26_subrep  0.3063         0.0443 0.1315    0.0219
+  corrected              subrep  1.0543         0.0069 0.0342    0.0000
+uncorrected                 act -0.0683         0.0095 0.0224    0.0018
+uncorrected diff_p26_p25_subrep -0.0017         0.0327 0.1597    0.8558
+uncorrected             p25_act -0.0413         0.0013 0.0778    0.5991
+uncorrected          p25_subrep  0.3295         0.0353 0.1100    0.0018
+uncorrected             p26_act  0.0350         0.0179 0.0860    0.7296
+uncorrected          p26_subrep  0.3279         0.0160 0.1246    0.0108
+uncorrected              subrep  0.7970         0.0070 0.0325    0.0000

@@ -1,0 +1,17 @@
+
+R routes among contraction rows (disjoint: an institution with any award shared with a base-window partner is counted under 'prior'; the two indicators sum to 'funded'):
+      funded  funded_prior  funded_other
+fy                                      
+2025     896           262           634
+2026     716           216           500
+check prior+other==funded: True
+         model    term     b25   se25     b26   se26    diff  se_diff  p_diff   net25  se_net25   net26  se_net26
+     J1_frozen lstrong  0.0169 0.0211  0.0913 0.0227  0.0744   0.0290  0.0104 -0.0112    0.0206  0.0551    0.0222
+J6_route_prior lstrong -0.0023 0.0212 -0.0258 0.0205 -0.0236   0.0268  0.3791  0.1064    0.0222  0.0861    0.0205
+J7_route_other lstrong  0.0192 0.0269  0.1171 0.0273  0.0979   0.0342  0.0042 -0.1176    0.0276 -0.0311    0.0276
+            funded  funded_prior  funded_other
+strong_grp                                    
+0            0.118         0.007         0.111
+1            0.573         0.124         0.449
+2-3          0.790         0.272         0.519
+4+           0.969         0.832         0.136

@@ -16,8 +16,8 @@
 \renewcommand{\thefigure}{S\arabic{figure}}
 \onehalfspacing
 
-\title{Supplementary Information for\\[4pt] Collaborative Embeddedness and Institutional Survival under the 2025 NSF Funding Contraction}
-\author{Moses Boudourides}
+\title{Supplementary Information for\\[4pt] Collaborative Embeddedness and Continued NSF Funding during the 2025--2026 Contraction}
+\ifdefined\ANON\author{}\else\author{Moses Boudourides}\fi
 \date{}
 
 \begin{document}
@@ -25,52 +25,83 @@
 
 \section*{Supplementary Note 1. Data construction}
 
-The award records were collected from the NSF Award Search interface one calendar month at a time for award dates between 1 October 2010 and 30 September 2025, giving 152,453 unique awards. Restricting to US organizations, to standard grants, continuing grants and cooperative agreements, and to the research directorates leaves 147,249 awards. Of these, 5,011 repeat the abstract of an award that started more than 365 days earlier and are treated as transfers, leaving 142,238 awards. Linking partner awards of collaborative projects gives 127,473 projects, of which 11,285 involve more than one institution after organizations are mapped to IPEDS campuses.
+The NSF Award Search interface returns the records of a query in an order that is not stable across pages, so that reading a month of awards page by page both repeats and omits records. Every day from 1 October 2010 to 30 September 2026 was therefore queried separately, and its pages were read repeatedly until the number of unique awards equalled the total that the interface reports for the query. Every day reached this total. The resulting 187,533 awards (FY2011--2026) include 180,748 for FY2011--2025, against 152,453 obtained by reading whole months once.
 
-Collaborative awards are linked when their titles begin with ``Collaborative Research'' and they share either the normalized title, after removal of programme tags such as RUI or EAGER, or the opening 600 characters of the normalized abstract, with start dates that chain within 365 days. Of the resulting clusters, 24.4\% contain a single institution; these are cases in which only one partner was funded or in which partner awards carry different abstracts and titles, and they are treated as single-institution projects.
+Restricting to US organizations, to standard grants, continuing grants and cooperative agreements, and to the research directorates leaves 181,278 awards. Of these, 4,731 are transfers under the rule described in Methods (full abstract repeated at a different institution, more than 365 days later, same principal investigator's surname when recorded), leaving 176,547 awards. Linking partner awards of collaborative projects gives 155,496 projects, of which 14,235 involve more than one institution after organizations are mapped to IPEDS campuses. Programme tags (for example RUI:, EAGER:, CAREER:) are removed from titles before punctuation is normalized, so that tagged and untagged partner awards share a title; 8.9\% of the collaborative clusters contain a single institution. Of the projects, 677 contain awards from more than one fiscal year; for the funding outcomes each institution is assigned to the fiscal years of its own awards, and a project enters a collaboration history only after its last award.
 
-Organizations were matched to the IPEDS 2023 directory in four passes: exact match of the normalized name or an IPEDS alias within the state; the IPEDS name stripped of its campus suffix, taking the campus with the largest undergraduate enrolment when several share a base name; a list of legal names that normalization does not reduce to the institution's name (for example research foundations and auxiliary corporations); and fuzzy matching within the state, requiring the same first word and token-set and token-sort similarities of at least 92. Matched organizations account for 89\% of awards.
+Organizations were matched to the IPEDS 2023 directory in four passes: exact match of the normalized name or an IPEDS alias within the state; the IPEDS name stripped of its campus suffix, taking the campus with the largest undergraduate enrolment when several share a base name (25 NSF organizations, 6,310 awards); a list of legal names that normalization does not reduce to the institution's name; and fuzzy matching within the state, requiring the same first word and token-set and token-sort similarities of at least 92 (42 organizations, 2,201 awards). Matched organizations account for 89.7\% of awards. Unmatched organizations whose names mark them as colleges or universities, such as CUNY College of Staten Island or CUNY Baruch College, are classed as other academic institutions (241 organizations, 1,514 awards). Table~\ref{tab:s16} repeats the main estimates without all of these less certain assignments.
+
+\input{si_tables/S0_sample}
 
 \section*{Supplementary Note 2. Topic flags}
 
-Before matching, NSF's closing statement on review criteria is removed from each abstract, and scientific uses of the same words are neutralized (genetic, species, functional and other forms of \emph{diversity}; fluid, melt and mineral \emph{inclusions}; \emph{minority} carriers, spins and phases; \emph{equity} markets and returns). The DEI flag requires at least two distinct terms from: diversity, equity, equitable, inclusion, inclusive, inclusivity, underrepresented, underserved, marginalized, minority or minorities, historically excluded, broaden or broadening participation, BIPOC, Hispanic, Latino/a/x, African American, women in STEM/science/engineering/computing, gender, LGBT, racial, racism, anti-racist, social justice, Indigenous, tribal, first-generation, intersectional, HBCU, minority-serving and Hispanic-serving. The misinformation flag requires one of misinformation, disinformation, malinformation, fact-checking, content moderation, fake news or information integrity; the environmental-justice flag one of environmental, climate or energy justice, frontline communities or Justice40. Table~\ref{tab:s1} validates the flags against NSF's list of terminated awards and Table~\ref{tab:s2} reports them by year.
+Before matching, NSF's closing statement on review criteria is removed from each abstract, and scientific uses of the same words are neutralized (genetic, species, functional and other forms of \emph{diversity}; fluid, melt and mineral \emph{inclusions}; \emph{minority} carriers, spins and phases; \emph{equity} markets and returns). The DEI flag requires terms from at least two distinct concepts, each counted once: diversity; equity or equitable; inclusion, inclusive or inclusivity; underrepresented, underserved, marginalized or historically excluded; minority or minority-serving; broadening participation; BIPOC, racial, racism or anti-racist; Hispanic, Hispanic-serving or Latino/a/x; African American or HBCU; women in STEM, science, engineering or computing, or gender; LGBT; social justice; Indigenous or tribal; first-generation; intersectional. The misinformation flag requires one of misinformation, disinformation, malinformation, fact-checking, content moderation, fake news or information integrity; the environmental-justice flag one of environmental, climate or energy justice, frontline communities or Justice40. Table~\ref{tab:s1} relates the flags to NSF's list of terminated awards among the awards active when the terminations were made; this measures their association with termination, not their semantic precision. Table~\ref{tab:s2} reports the flags by year.
 
 \input{si_tables/S1_flags}
 \input{si_tables/S2_flags_by_fy}
 
-\section*{Supplementary Note 3. Concentration}
+\section*{Supplementary Note 3. Participation, concentration and the volume benchmark}
 
-Table~\ref{tab:s3} reports every concentration measure over active institutions; Table~\ref{tab:s4} the fixed-population measures and the main measures with trends fitted from FY2011. The Gini coefficient over active institutions falls in FY2025 because the institutions that stop receiving awards are small; this is why the fixed population is used in the main text.
+\input{si_tables/S3_its}
+\input{si_tables/S4_fixed_rolling}
+\input{si_tables/S5_decomposition}
+\input{si_tables/S6_benchmark}
 
-\input{si_tables/S3_rq1_its}
-\input{si_tables/S4_rq1_fixed}
+The alternative benchmarks, the calibration by prior-award frequency, the stress test at FY2026 severity, the benchmark for re-entry and alternative specifications of the FY2026 share of the fifty largest recipients are in Tables~\ref{tab:s18}--\ref{tab:s20} and \ref{tab:s26}.
+
+\input{si_tables/S18_benchmarks}
+\input{si_tables/S19_frequency_stress}
+\input{si_tables/S20_reentry_benchmark}
+\input{si_tables/S26_concentration}
 
 \section*{Supplementary Note 4. Panel models}
 
-\input{si_tables/S5_ppml_a}
-\input{si_tables/S6_ppml_b}
-\input{si_tables/S7_event_study}
+\input{si_tables/S7_ppml_n}
+\input{si_tables/S8_ppml_amt}
+\input{si_tables/S9_ppml_rob}
+\input{si_tables/S10_event_study}
+\input{si_tables/S24_ppml_contrasts}
+\input{si_tables/S25_epscor_event}
 
-\section*{Supplementary Note 5. Recurring collaboration}
+\section*{Supplementary Note 5. Receiving a new award}
 
-\input{si_tables/S8_rhem}
-\input{si_tables/S9_lpm}
+\input{si_tables/S11_lpm}
+\input{si_tables/S12_net}
+\input{si_tables/S13_reentry}
 
-\section*{Supplementary Note 6. Tier assortativity and predictability}
+The frozen-network models, the FY2026$-$FY2025 contrasts, the route split, the year-specific slopes, the severity interactions, the logit and the minority-serving contrasts are in Tables~\ref{tab:s21}--\ref{tab:s23} and \ref{tab:s29}.
+
+\input{si_tables/S21_contrasts}
+\input{si_tables/S22_year_slopes}
+\input{si_tables/S23_severity}
+\input{si_tables/S29_msi}
+\input{si_tables/S31_raw_gradient}
+
+\section*{Supplementary Note 6. Hyperevent model and tier mixing}
+
+Table~\ref{tab:s27} reports the main hyperevent model with the exact sampling correction and a simulation of that correction; Table~\ref{tab:s14} reports a simpler specification without the correction, on all projects, for comparison.
+
+\input{si_tables/S27_rhem_corrected}
+\input{si_tables/S14_rhem}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.72\linewidth]{figS1_assortativity.pdf}
-\caption{Weighted tier assortativity of the collaboration hypergraph by fiscal year (four tiers: R1, R2, other academic, non-academic) and the mean of 100 curveball randomizations that keep institution degrees and hyperedge sizes fixed.}
+\caption{Weighted tier assortativity of funded multi-institution collaborations by fiscal year (four tiers: R1, R2, other academic, non-academic), with participant weighting ($1/(k-1)$ per member pair) and project weighting ($2/[k(k-1)]$ per pair), and the mean of 100 curveball randomizations that keep institution degrees and hyperedge sizes fixed (participant weighting).}
 \label{fig:s1}
 \end{figure}
 
-\input{si_tables/S10_assort}
-\input{si_tables/S11_its_rq4_auc}
+\input{si_tables/S15_mixing}
+\input{si_tables/S28_collab_participation}
+
+\section*{Supplementary Note 7. Sensitivity}
+
+\input{si_tables/S16_sensitivity}
+\input{si_tables/S30_frozen_sensitivity}
 
 \clearpage
-\section*{Supplementary Note 7. Topics}
+\section*{Supplementary Note 8. Topics}
 
-\input{si_tables/S12_topics}
+\input{si_tables/S17_topics}
 
 \end{document}

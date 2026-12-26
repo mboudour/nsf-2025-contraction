@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """Step 2 of 8. Clean and parse the harvested NSF awards into one table.
 
-Input : data/raw/api/FY<year>/<yyyy>-<mm>.jsonl.gz   (from Step 1)
+Revision: reads the complete day-by-day harvest (data/raw/api_v3, FY2011-2026);
+name-based institution keys use '#' between name and state, so no key can
+contain '|', the character that separates project members; program tags
+(RUI:, EAGER:, CAREER:, ...) are removed from titles before punctuation is
+normalized.
+
+Input : data/raw/api_v3/FY<year>/<yyyy>-<mm>.jsonl.gz   (from Step 1b)
 Output: data/processed/awards.parquet (or awards.csv.gz if pyarrow is missing)
           one row per award: ids, FY, dates, amounts, directorate/division,
           program codes, awardee/institution, PI, title, normalized title,
@@ -20,7 +26,7 @@ import unicodedata
 
 import pandas as pd
 
-RAW = os.path.join("data", "raw", "api")
+RAW = os.path.join("data", "raw", "api_v3")
 PROC = os.path.join("data", "processed")
 
 KEEP = ["id", "date", "startDate", "expDate", "initAmendmentDate", "latestAmendmentDate",
@@ -55,10 +61,16 @@ def norm_name(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+# program tags written in capitals before a colon, e.g. "RUI:", "EAGER:",
+# "CAREER: RUI:", "NSF-BSF:", "US-Ireland R&D Partnership:" is left alone
+TAG_RE = re.compile(r"^\s*((?:[A-Z0-9][A-Z0-9&/\-]{1,14})\s*:\s*)+")
+
+
 def norm_title(t):
     if not t:
         return None
     t = COLLAB_RE.sub("", t)
+    t = TAG_RE.sub("", t)
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"[^a-z0-9 ]+", " ", t)
     return re.sub(r"\s+", " ", t).strip()
@@ -109,7 +121,8 @@ def main():
     # institution key: UEI when present, otherwise normalized name + state
     df["inst_key"] = df["ueiNumber"].where(
         df["ueiNumber"].notna() & (df["ueiNumber"] != ""),
-        "NAME:" + df["inst_name_norm"].fillna("") + "|" + df["awardeeStateCode"].fillna(""))
+        "NAME:" + df["inst_name_norm"].fillna("") + "#" + df["awardeeStateCode"].fillna(""))
+    assert not df["inst_key"].str.contains("|", regex=False).any(), "institution key contains '|'"
     df["is_us"] = df["awardeeCountryCode"].fillna("US").str.upper().isin(["US", "USA"])
 
     try:
@@ -127,6 +140,7 @@ def main():
                    state=("awardeeStateCode", lambda s: s.mode().iat[0] if s.notna().any() else None),
                    n_awards=("id", "size"),
                    n_awards_2025=("fy", lambda s: int((s == 2025).sum())),
+                   n_awards_2026=("fy", lambda s: int((s == 2026).sum())),
                    first_fy=("fy", "min"), last_fy=("fy", "max"))
               .reset_index()
               .sort_values("n_awards", ascending=False))
@@ -154,6 +168,9 @@ def main():
     L.append(pd.crosstab(df["dirAbbr"].fillna("NA"), df["fy"]).to_string())
     L.append("\nTop 25 institutions:")
     L.append(inst.head(25)[["inst_key", "name", "state", "n_awards", "n_awards_2025"]].to_string(index=False))
+    tagged = df["title"].fillna("").map(lambda t: bool(TAG_RE.match(COLLAB_RE.sub("", t))))
+    L.append(f"\ntitles with program tags removed: {int(tagged.sum())}")
+    L.append(df.loc[tagged, "title"].head(8).to_string())
     L.append("\nExample collaborative title groups (normalized title, n awards):")
     cg = (df[df["is_collab_title"]].groupby("title_norm").size().sort_values(ascending=False))
     L.append(cg.head(10).to_string())

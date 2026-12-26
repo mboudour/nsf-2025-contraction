@@ -19,6 +19,11 @@ Unmatched awardees are non-academic organizations (companies, museums,
 nonprofits, federal labs) or institutions IPEDS does not list.
 
 Tier: R1 (C21BASIC 15), R2 (16), other academic, non-academic.
+Revision: an unmatched awardee whose name marks it as a college or
+university is classed as other academic and flagged academic_unresolved
+(it is not silently counted as non-academic). Matches made through the
+largest-campus or fuzzy rules are flagged match_ambiguous; strict-mapping
+sensitivity runs drop flagged units.
 
 Input : data/processed/institutions_c.csv, awards_analysis.parquet (Step 3)
 Output: data/processed/institutions_class.csv
@@ -258,6 +263,14 @@ def main():
     df.loc[df["unitid"].notna(), "tier"] = "other academic"
     df.loc[df["CBASIC"] == 15, "tier"] = "R1"
     df.loc[df["CBASIC"] == 16, "tier"] = "R2"
+    acad_re = (r"\b(?:university|college|community college|institute of technology|polytechnic|"
+               r"school of mines|cuny|suny|seminary|academy of art)\b")
+    nm = df["name"].fillna("").str.lower()
+    unres = df["unitid"].isna() & nm.str.contains(acad_re, regex=True) & \
+        ~nm.str.contains(r"\b(?:foundation|corporation|corp|inc|llc|press)\b", regex=True)
+    df["academic_unresolved"] = unres
+    df.loc[unres, "tier"] = "other academic"
+    df["match_ambiguous"] = df["match_method"].isin(["base", "fuzzy"]) | unres
     df["control"] = df["CONTROL"].map({1: "public", 2: "private nonprofit", 3: "private for-profit"})
     df["hbcu"] = df["HBCU"] == 1
     df["tribal"] = df["TRIBAL"] == 1
@@ -274,7 +287,7 @@ def main():
     df["inst_id"] = df["inst_id"].fillna(df["inst_key_c"])
     keep = ["inst_key_c", "inst_id", "name", "state", "uei", "parent_uei", "n_awards", "first_fy", "last_fy",
             "unitid", "INSTNM", "match_method", "match_score", "carnegie_basic", "tier", "control",
-            "hbcu", "tribal", "hsi", "pbi", "aanapisi", "nasnti", "msi_any", "epscor"]
+            "hbcu", "tribal", "hsi", "pbi", "aanapisi", "nasnti", "msi_any", "epscor", "academic_unresolved", "match_ambiguous"]
     df = df[keep].rename(columns={"INSTNM": "ipeds_name"})
     df.to_csv(os.path.join(PROC, "institutions_class.csv"), index=False)
 
@@ -294,8 +307,13 @@ def main():
     L.append("\nMSI / EPSCoR (institutions, awards):")
     for c in ["msi_any", "hbcu", "tribal", "hsi", "pbi", "aanapisi", "nasnti", "epscor"]:
         L.append(f"  {c:9s}: {int(df[c].sum()):5d} inst, {int(df.loc[df[c], 'n_awards'].sum()):6d} awards")
+    L.append(f"\nUnmatched but academic by name (academic_unresolved): {int(df.academic_unresolved.sum())} inst, "
+             f"{int(df.loc[df.academic_unresolved, 'n_awards'].sum())} awards")
+    L.append(df[df.academic_unresolved].nlargest(15, "n_awards")[["name", "state", "n_awards"]].to_string(index=False))
+    L.append(f"Ambiguous matches (base/fuzzy/unresolved): {int(df.match_ambiguous.sum())} inst, "
+             f"{int(df.loc[df.match_ambiguous, 'n_awards'].sum())} awards")
     L.append("\nLargest UNMATCHED institutions (check for missed universities):")
-    L.append(df[df.unitid.isna()].nlargest(40, "n_awards")[["name", "state", "n_awards"]]
+    L.append(df[df.unitid.isna() & ~df.academic_unresolved].nlargest(40, "n_awards")[["name", "state", "n_awards"]]
              .to_string(index=False))
     L.append("\nLowest-score fuzzy matches kept (check):")
     L.append(df[df.match_method == "fuzzy"].nsmallest(25, "match_score")

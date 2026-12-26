@@ -1,6 +1,21 @@
 #!/usr/bin/env python3
 """Step 3 of 8. Reconstruct projects as hyperedges on institutions.
 
+Revision:
+  * Transfers: an award is a transfer only if its FULL normalized abstract
+    repeats that of an award that started more than GAP_DAYS earlier, at a
+    DIFFERENT institution, with the same PI surname (when both surnames are
+    known). Option --transfer prefix restores the earlier 600-character
+    rule; --transfer none removes nothing (for sensitivity runs).
+  * Project span: a linked cluster is cut wherever an award starts more than
+    GAP_DAYS after the first award of the current piece, so no project spans
+    more than GAP_DAYS.
+  * Members are joined with '|' only after checking that no key contains '|'.
+  * Program tags are removed in Step 2, before punctuation is normalized.
+  * Each award keeps its own fiscal year (column fy); projects list the
+    fiscal years of their awards (award_fys).
+  * --out DIR writes outputs to another folder (for sensitivity runs).
+
 Input : data/processed/awards.parquet (or awards.csv.gz)   (from Step 2)
 Rules :
   1. Analysis sample: US awardees; Standard Grant, Continuing Grant,
@@ -26,6 +41,7 @@ Output: data/processed/awards_analysis.parquet   awards + inst_key_c + project_i
         data/processed/institutions_c.csv         consolidated institutions
         step3_summary.txt                         diagnostics to upload
 """
+import argparse
 import os
 import re
 
@@ -73,6 +89,13 @@ def consolidate_institutions(df):
     return key, int(name_based.sum()), int(mapped.notna().sum())
 
 
+def abstract_full(s):
+    if not isinstance(s, str):
+        return None
+    t = re.sub(r"[^a-z0-9]+", "", s.lower())
+    return t if len(t) >= 200 else None
+
+
 def abstract_key(s):
     if not isinstance(s, str):
         return None
@@ -81,11 +104,9 @@ def abstract_key(s):
 
 
 def title_key(s):
-    if not isinstance(s, str) or not s:
+    if not isinstance(s, str) or not s.strip():
         return None
-    # drop program tags left after "Collaborative Research:" (RUI:, EAGER:, ...)
-    t = re.sub(r"^((?:[a-z0-9\-]{2,12}\s*){1,2}:\s*)+", "", s)
-    return t.strip() or None
+    return s.strip()
 
 
 class UF:
@@ -116,19 +137,33 @@ def link_by(c, key, uf):
         prev_k, prev_i, prev_t = k, i, t
 
 
-def flag_transfers(df):
-    """An award whose abstract repeats that of an earlier award starting more
-    than GAP_DAYS before it is a transfer/continuation (e.g. a PI moving to a
-    new institution), not a new funding decision."""
-    t0 = df["startDate"].fillna(df["date"])
-    k = df["abstractText"].map(abstract_key)
-    s = pd.DataFrame({"k": k, "t0": t0}).dropna()
-    sizes = s.groupby("k")["k"].transform("size")
-    s = s[sizes <= MAX_KEY_GROUP]
-    first = s.groupby("k")["t0"].transform("min")
-    is_tr = (s["t0"] - first).dt.days > GAP_DAYS
+def flag_transfers(df, rule):
+    """prefix: abstract opening repeats one of an award starting > GAP_DAYS
+    earlier (earlier rule). strict: full abstract repeats that of an award
+    starting > GAP_DAYS earlier at a different institution, same PI surname
+    when both are known."""
     out = pd.Series(False, index=df.index)
-    out.loc[is_tr.index] = is_tr
+    if rule == "none":
+        return out
+    t0 = df["startDate"].fillna(df["date"])
+    if rule == "prefix":
+        k = df["abstractText"].map(abstract_key)
+        s = pd.DataFrame({"k": k, "t0": t0}).dropna()
+        sizes = s.groupby("k")["k"].transform("size")
+        s = s[sizes <= MAX_KEY_GROUP]
+        first = s.groupby("k")["t0"].transform("min")
+        out.loc[s.index] = (s["t0"] - first).dt.days > GAP_DAYS
+        return out
+    k = df["abstractText"].map(abstract_full)
+    pi = df["piLastName"].fillna("").str.lower().str.strip()
+    s = pd.DataFrame({"k": k, "t0": t0, "inst": df["inst_key_c"], "pi": pi}).dropna(subset=["k", "t0"])
+    s = s.sort_values(["k", "t0"])
+    first = s.groupby("k").head(1).set_index("k")
+    f_t0, f_inst, f_pi = (s["k"].map(first["t0"]), s["k"].map(first["inst"]),
+                          s["k"].map(first["pi"]))
+    same_pi = (s["pi"] == "") | (f_pi == "") | (s["pi"] == f_pi)
+    tr = ((s["t0"] - f_t0).dt.days > GAP_DAYS) & (s["inst"] != f_inst) & same_pi
+    out.loc[s.index] = tr
     return out
 
 
@@ -144,27 +179,52 @@ def build_projects(df):
     link_by(c, "k_title", uf)
     link_by(c, "k_abs", uf)
     c["cluster"] = [uf.find(i) for i in c["pos"]]
-    df.loc[c.index, "project_id"] = "C:" + c["cluster"].astype(str)
-    return df
+    # cut clusters so that no piece spans more than GAP_DAYS
+    c = c.sort_values(["cluster", "t0"])
+    piece, n_cut = [], 0
+    cur_cl, cur_start, k = None, None, 0
+    for cl, t in zip(c["cluster"], c["t0"]):
+        if cl != cur_cl:
+            cur_cl, cur_start, k = cl, t, 0
+        elif (t - cur_start).days > GAP_DAYS:
+            k += 1
+            n_cut += 1
+            cur_start = t
+        piece.append(f"{cl}.{k}")
+    c["piece"] = piece
+    df.loc[c.index, "project_id"] = "C:" + c["piece"]
+    return df, n_cut
 
 
 def main():
+    global PROC
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--transfer", choices=["strict", "prefix", "none"], default="strict")
+    ap.add_argument("--out", default=None, help="output folder (default data/processed)")
+    args = ap.parse_args()
     a = read_awards()
+    if args.out:
+        PROC = args.out
+        os.makedirs(PROC, exist_ok=True)
     n0 = len(a)
     a = a[a["is_us"] & a["transType"].isin(TYPES) & a["dirAbbr"].isin(DIRS)].copy()
     n1 = len(a)
 
     a["inst_key_c"], n_name, n_merged = consolidate_institutions(a)
-    a["is_transfer"] = flag_transfers(a)
+    assert not a["inst_key_c"].astype(str).str.contains("|", regex=False).any(), \
+        "institution key contains '|'"
+    alt = {r: int(flag_transfers(a, r).sum()) for r in ["prefix", "strict"]}
+    a["is_transfer"] = flag_transfers(a, args.transfer)
     tr_by_fy = a.groupby("fy")["is_transfer"].sum()
     n_tr = int(a["is_transfer"].sum())
     a = a[~a["is_transfer"]].copy()
-    a = build_projects(a)
+    a, n_cut = build_projects(a)
     out_a = save(a, "awards_analysis")
 
     g = a.groupby("project_id")
     proj = pd.DataFrame({
         "fy": g["fy"].min(),
+        "award_fys": g["fy"].agg(lambda s: "|".join(str(int(x)) for x in sorted(set(s.dropna())))),
         "start": g["startDate"].min(),
         "n_awards": g.size(),
         "n_inst": g["inst_key_c"].nunique(),
@@ -189,12 +249,16 @@ def main():
     inst.to_csv(os.path.join(PROC, "institutions_c.csv"), index=False)
 
     L = [f"awards in: {n0}; analysis sample: {n1}",
-         f"transfers/continuations removed (same abstract as an award starting >{GAP_DAYS} days earlier): {n_tr}",
+         f"transfer rule used: {args.transfer}; transfers flagged under prefix rule: {alt['prefix']}, "
+         f"under strict rule: {alt['strict']}; removed: {n_tr}",
          "transfers by FY: " + ", ".join(f"{int(k)}:{int(v)}" for k, v in tr_by_fy.items()),
          f"name-based institution rows: {n_name}; merged into UEI keys: {n_merged}",
          f"institutions before: {a['inst_key'].nunique()}; after: {a['inst_key_c'].nunique()}",
          f"outputs: {out_a}, {out_p}, institutions_c.csv",
-         f"projects: {len(proj)}; collaborative clusters: {int(proj['collab'].sum())}"]
+         f"projects: {len(proj)}; collaborative clusters: {int(proj['collab'].sum())}",
+         f"cluster cuts made to keep every project within {GAP_DAYS} days: {n_cut}",
+         f"projects whose awards fall in more than one fiscal year: "
+         f"{int(proj['award_fys'].str.contains('|', regex=False).sum())}"]
     cp = proj[proj["collab"]]
     L.append(f"collaborative clusters with 1 institution: {(cp['n_inst'] == 1).sum()} "
              f"({(cp['n_inst'] == 1).mean():.1%}); spanning >1 directorate: {(cp['n_dirs'] > 1).sum()}")

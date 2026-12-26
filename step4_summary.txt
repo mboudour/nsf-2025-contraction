@@ -1,114 +1,133 @@
-analysis units (inst_id): 6707; R1 units: 146
-institutions: 6728; Carnegie column used: C21BASIC; fuzzy engine: rapidfuzz
+analysis units (inst_id): 7529; R1 units: 146
+institutions: 7551; Carnegie column used: C21BASIC; fuzzy engine: rapidfuzz
 
 Match method (institutions, awards):
               inst  awards
 match_method              
-base            25    5105
-exact         1374  120716
-fuzzy           40    1769
-none          5289   14648
+base            25    6310
+exact         1442  149816
+fuzzy           42    2201
+none          6042   18220
 
 Share of awards at matched institutions: 0.897
 
 Tier (institutions, awards, share of awards):
                 inst  awards  share
 tier                               
-R1               159  103180  0.725
-R2               128   13580  0.095
-non-academic    5289   14648  0.103
-other academic  1152   10830  0.076
+R1               159  128005  0.725
+R2               128   16850  0.095
+non-academic    5801   16706  0.095
+other academic  1463   14986  0.085
 
 MSI / EPSCoR (institutions, awards):
-  msi_any  :   434 inst,  24639 awards
-  hbcu     :    75 inst,   1968 awards
-  tribal   :    28 inst,    153 awards
-  hsi      :   298 inst,  21699 awards
-  pbi      :    97 inst,   2298 awards
-  aanapisi :   236 inst,  76575 awards
-  nasnti   :    39 inst,    664 awards
-  epscor   :   950 inst,  20505 awards
+  msi_any  :   456 inst,  30569 awards
+  hbcu     :    78 inst,   2501 awards
+  tribal   :    30 inst,    212 awards
+  hsi      :   310 inst,  26808 awards
+  pbi      :   103 inst,   2909 awards
+  aanapisi :   240 inst,  94911 awards
+  nasnti   :    43 inst,    882 awards
+  epscor   :  1068 inst,  25954 awards
+
+Unmatched but academic by name (academic_unresolved): 241 inst, 1514 awards
+                                                    name state  n_awards
+University of Maryland Center for Environmental Sciences    MD       112
+                           CUNY College of Staten Island    NY        82
+                                     CUNY Baruch College    NY        48
+              Maricopa County Community College District    AZ        40
+                      New York University Medical Center    NY        34
+                               EAST TEXAS A&M UNIVERSITY    TX        33
+                                  SUNY College at Oswego    NY        32
+            University of Alaska Southeast Juneau Campus    AK        29
+                    Vanderbilt University Medical Center    TN        26
+                                        SIENA UNIVERSITY    NY        26
+                 University of Connecticut Health Center    CT        24
+                        Augustana University Association    SD        21
+                                 Millersville University    PA        20
+        University of Tennessee Institute of Agriculture    TN        20
+                     The Texas A&M University System HSC    TX        19
+Ambiguous matches (base/fuzzy/unresolved): 308 inst, 10025 awards
 
 Largest UNMATCHED institutions (check for missed universities):
                                                         name state  n_awards
-                        Woods Hole Oceanographic Institution    MA       762
-                                 Gordon Research Conferences    RI       470
-                                National Academy of Sciences    DC       293
-                  University Corporation For Atmospheric Res    CO       263
-                    National Bureau of Economic Research Inc    MA       223
-                                           SRI International    CA       132
-                             American Museum Natural History    NY       109
-                                     Smithsonian Institution    DC       102
-                          Carnegie Institution of Washington    DC        98
-    University of Maryland Center for Environmental Sciences    MD        89
-                                                    TERC Inc    MA        83
-                       Bigelow Laboratory for Ocean Sciences    ME        81
-                                Marine Biological Laboratory    MA        77
-                    International Computer Science Institute    CA        74
-                                  Materials Research Society    PA        73
-                               CUNY College of Staten Island    NY        73
-                                Education Development Center    MA        71
-                               Cold Spring Harbor Laboratory    NY        68
-Nevada System of Higher Education, Desert Research Institute    NV        68
-           Smithsonian Institution Astrophysical Observatory    MA        67
-                        Donald Danforth Plant Science Center    MO        66
-                 NorthWest Research Associates, Incorporated    WA        66
-                    American Institute of Chemical Engineers    NY        59
-                   Cary Institute of Ecosystem Studies, Inc.    NY        53
-                                          Santa Fe Institute    NM        52
-                             Field Museum of Natural History    IL        51
-                                          Concord Consortium    MA        47
-                  American Society For Engineering Education    DC        45
-                                Institute For Advanced Study    NJ        43
-                      Woodwell Climate Research Center, Inc.    MA        40
-         American Association for the Advancement of Science    DC        40
-                               Associated Universities, Inc.    VA        40
- American Institutes for Research in the Behavioral Sciences    VA        40
-                                     SPACE SCIENCE INSTITUTE    CO        39
-                                         CUNY Baruch College    NY        38
-                                              QEM Network HQ    DC        38
-                 AUGUSTA UNIVERSITY RESEARCH INSTITUTE, INC.    GA        38
- Research Foundation CUNY - Advanced Science Research Center    NY        37
-                              Computing Research Association    DC        36
-                    Monterey Bay Aquarium Research Institute    CA        36
+                        Woods Hole Oceanographic Institution    MA       930
+                                 Gordon Research Conferences    RI       599
+                                National Academy of Sciences    DC       378
+                  University Corporation For Atmospheric Res    CO       322
+                    National Bureau of Economic Research Inc    MA       284
+                                           SRI International    CA       168
+                             American Museum Natural History    NY       147
+                          Carnegie Institution of Washington    DC       128
+                                     Smithsonian Institution    DC       123
+                       Bigelow Laboratory for Ocean Sciences    ME        96
+                                Marine Biological Laboratory    MA        95
+                    International Computer Science Institute    CA        93
+                                  Materials Research Society    PA        92
+                                Education Development Center    MA        91
+                                                    TERC Inc    MA        89
+Nevada System of Higher Education, Desert Research Institute    NV        87
+           Smithsonian Institution Astrophysical Observatory    MA        82
+                               Cold Spring Harbor Laboratory    NY        81
+                 NorthWest Research Associates, Incorporated    WA        80
+                        Donald Danforth Plant Science Center    MO        78
+                    American Institute of Chemical Engineers    NY        74
+                             Field Museum of Natural History    IL        68
+                                          Santa Fe Institute    NM        68
+                   Cary Institute of Ecosystem Studies, Inc.    NY        66
+                                          Concord Consortium    MA        61
+                               Associated Universities, Inc.    VA        54
+                  American Society For Engineering Education    DC        53
+         American Association for the Advancement of Science    DC        49
+                              Computing Research Association    DC        49
+                              The Scripps Research Institute    CA        48
+                                     SPACE SCIENCE INSTITUTE    CO        47
+                                  American Geophysical Union    DC        47
+                      Woodwell Climate Research Center, Inc.    MA        46
+ American Institutes for Research in the Behavioral Sciences    VA        46
+                 AUGUSTA UNIVERSITY RESEARCH INSTITUTE, INC.    GA        45
+                                Institute For Advanced Study    NJ        45
+                               Berkeley Geochronology Center    CA        44
+             CAL POLY HUMBOLDT SPONSORED PROGRAMS FOUNDATION    CA        44
+                                              QEM Network HQ    DC        43
+                                            Rand Corporation    CA        42
 
 Lowest-score fuzzy matches kept (check):
                                           name                                         ipeds_name state  match_score  n_awards
-                Metropolitan Community College                Metropolitan Community College Area    NE         92.3         2
     Rancho Santiago Community College District  Rancho Santiago Community College District Office    CA         92.3         2
+                Metropolitan Community College                Metropolitan Community College Area    NE         92.3         2
                 METROPOLITAN COMMUNITY COLLEGE                Metropolitan Community College Area    NE         92.3         1
-   San Mateo County Community College District San Mateo County Community College District Office    CA         92.5         8
-                   Southeast Community College                   Southeast Community College Area    NE         93.1         3
-             Hobart and William Smith Colleges                      Hobart William Smith Colleges    NY         93.5        21
+   San Mateo County Community College District San Mateo County Community College District Office    CA         92.5        12
+                   Southeast Community College                   Southeast Community College Area    NE         93.1         4
+             Hobart and William Smith Colleges                      Hobart William Smith Colleges    NY         93.5        25
     Patrick Henry Community College Foundation                  Patrick & Henry Community College    VA         93.9         1
             University of Puerto Rico in Ponce                 University of Puerto Rico at Ponce    PR         94.1         3
-                  Loyola University of Chicago                          Loyola University Chicago    IL         94.3        74
-    University of Massachusetts Medical School    University of Massachusetts Chan Medical School    MA         94.4        20
-        CUNY Graduate School University Center         CUNY Graduate School and University Center    NY         95.0        77
+                  Loyola University of Chicago                          Loyola University Chicago    IL         94.3        87
+    University of Massachusetts Medical School    University of Massachusetts Chan Medical School    MA         94.4        29
+        CUNY Graduate School University Center         CUNY Graduate School and University Center    NY         95.0        93
      Paul Smith's College of Arts and Sciences            Paul Smiths College of Arts and Science    NY         95.0         4
-University of Arkansas Medical Sciences Campus        University of Arkansas for Medical Sciences    AR         95.1         6
-             University of Illinois at Chicago                     University of Illinois Chicago    IL         95.2       608
-                University of Maine Farmington                  University of Maine at Farmington    ME         95.2         2
+University of Arkansas Medical Sciences Campus        University of Arkansas for Medical Sciences    AR         95.1         8
+             University of Illinois at Chicago                     University of Illinois Chicago    IL         95.2       757
+                University of Maine Farmington                  University of Maine at Farmington    ME         95.2         3
                University of Puerto Rico Cayey                 University of Puerto Rico at Cayey    PR         95.4         4
                Southern University New Orleans                 Southern University at New Orleans    LA         95.4         3
-           University of Maryland at Baltimore                  University of Maryland, Baltimore    MD         95.5        26
-          University of Puerto Rico at Humacao                  University of Puerto Rico-Humacao    PR         95.7         8
-      University of Texas of the Permian Basin              The University of Texas Permian Basin    TX         95.7         4
+           University of Maryland at Baltimore                  University of Maryland, Baltimore    MD         95.5        34
+          University of Puerto Rico at Humacao                  University of Puerto Rico-Humacao    PR         95.7        10
+      University of Texas of the Permian Basin              The University of Texas Permian Basin    TX         95.7         5
           University of Puerto Rico at Bayamon                  University of Puerto Rico-Bayamon    PR         95.7         3
           University of Arkansas at Fort Smith                  University of Arkansas-Fort Smith    AR         95.7         1
-         University of Illinois at Springfield                 University of Illinois Springfield    IL         95.8         4
+          Louisiana State University at Eunice                  Louisiana State University-Eunice    LA         95.7         1
+         University of Illinois at Springfield                 University of Illinois Springfield    IL         95.8         8
          UNIVERSITY OF PUERTO RICO AT CAROLINA                 University of Puerto Rico-Carolina    PR         95.8         2
-         Teachers College, Columbia University            Teachers College at Columbia University    NY         96.0        33
 
 Largest R1 institutions (sanity):
                                              name                                  ipeds_name  n_awards
-Regents of the University of Michigan - Ann Arbor            University of Michigan-Ann Arbor      2404
-                         University of Washington     University of Washington-Seattle Campus      2042
-       University of Illinois at Urbana-Champaign     University of Illinois Urbana-Champaign      1935
-          Pennsylvania State Univ University Park   Pennsylvania State University-Main Campus      1898
-                Georgia Tech Research Corporation Georgia Institute of Technology-Main Campus      1860
-                    University of Texas at Austin           The University of Texas at Austin      1789
-                  University of Wisconsin-Madison             University of Wisconsin-Madison      1774
-                University of Colorado at Boulder              University of Colorado Boulder      1711
-                                Purdue University               Purdue University-Main Campus      1671
-                University of California-Berkeley           University of California-Berkeley      1643
+Regents of the University of Michigan - Ann Arbor            University of Michigan-Ann Arbor      2957
+                         University of Washington     University of Washington-Seattle Campus      2496
+          Pennsylvania State Univ University Park   Pennsylvania State University-Main Campus      2372
+       University of Illinois at Urbana-Champaign     University of Illinois Urbana-Champaign      2346
+                Georgia Tech Research Corporation Georgia Institute of Technology-Main Campus      2266
+                    University of Texas at Austin           The University of Texas at Austin      2218
+                  University of Wisconsin-Madison             University of Wisconsin-Madison      2208
+                University of Colorado at Boulder              University of Colorado Boulder      2122
+                                Purdue University               Purdue University-Main Campus      2067
+                University of California-Berkeley           University of California-Berkeley      2031

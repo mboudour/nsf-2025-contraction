@@ -1,97 +1,98 @@
-awards: 142238; output: award_topics.parquet; NMF K=40, vocabulary 30000
+awards: 176547; output: award_topics.parquet; NMF K=40, vocabulary 30000
 termination list rows: 1667; award-id column: 'Award ID'; columns: ['Award ID', 'Directorate', 'Recipient', 'Title', 'Obligated', 'Unnamed: 5', 'Date of export: 6/5/2025']
-terminated awards found in analysis sample: 1350
+terminated awards found in analysis sample: 1611
 
 Share flagged by FY:
         dei  misinfo  env_justice  climate  priority_sensitive
 fy                                                            
-2011  0.127    0.000        0.001    0.069               0.128
-2012  0.131    0.001        0.000    0.062               0.132
-2013  0.131    0.001        0.001    0.070               0.132
-2014  0.135    0.001        0.000    0.066               0.136
-2015  0.138    0.001        0.000    0.050               0.139
-2016  0.148    0.000        0.001    0.053               0.148
-2017  0.160    0.001        0.000    0.034               0.161
-2018  0.170    0.001        0.001    0.029               0.171
-2019  0.182    0.001        0.000    0.038               0.184
-2020  0.180    0.004        0.000    0.044               0.184
-2021  0.223    0.005        0.003    0.083               0.228
-2022  0.211    0.005        0.004    0.091               0.217
-2023  0.217    0.004        0.005    0.096               0.223
-2024  0.187    0.003        0.003    0.090               0.191
-2025  0.034    0.000        0.000    0.020               0.035
+2011  0.122    0.000        0.001    0.067               0.122
+2012  0.124    0.000        0.000    0.061               0.124
+2013  0.122    0.001        0.000    0.069               0.123
+2014  0.125    0.001        0.001    0.066               0.126
+2015  0.130    0.001        0.001    0.050               0.131
+2016  0.137    0.000        0.001    0.053               0.138
+2017  0.149    0.001        0.000    0.035               0.151
+2018  0.164    0.001        0.001    0.030               0.165
+2019  0.171    0.001        0.000    0.040               0.173
+2020  0.169    0.004        0.001    0.044               0.173
+2021  0.203    0.005        0.003    0.082               0.209
+2022  0.192    0.006        0.004    0.088               0.198
+2023  0.201    0.004        0.005    0.096               0.206
+2024  0.168    0.003        0.003    0.089               0.171
+2025  0.027    0.000        0.000    0.020               0.027
+2026  0.007    0.000        0.000    0.007               0.007
 
 Share flagged by directorate (FY2013-2024 vs FY2025):
 period   FY2013-24  FY2025
 dirAbbr                   
-BIO          0.179   0.012
-CISE         0.157   0.035
-EDU          0.414   0.131
-ENG          0.202   0.033
-GEO          0.137   0.017
-MPS          0.133   0.019
-OD           0.230   0.102
-SBE          0.172   0.021
-TIP          0.054   0.008
+BIO          0.159   0.012
+CISE         0.142   0.036
+EDU          0.362   0.075
+ENG          0.185   0.032
+GEO          0.117   0.013
+MPS          0.116   0.014
+OD           0.186   0.082
+SBE          0.156   0.013
+TIP          0.046   0.007
 
-Validation on awards made FY2021-2024 (active when the terminations happened):
-  dei                termination rate flagged 0.1123 vs unflagged 0.0107; OR 11.7; Fisher p 0.0e+00; flagged share of terminated 0.736
-  misinfo            termination rate flagged 0.3512 vs unflagged 0.0306; OR 17.2; Fisher p 7.1e-45; flagged share of terminated 0.048
-  env_justice        termination rate flagged 0.2333 vs unflagged 0.0312; OR 9.5; Fisher p 1.6e-20; flagged share of terminated 0.028
-  climate            termination rate flagged 0.0210 vs unflagged 0.0331; OR 0.6; Fisher p 6.2e-05; flagged share of terminated 0.059
-  priority_sensitive termination rate flagged 0.1162 vs unflagged 0.0089; OR 14.6; Fisher p 0.0e+00; flagged share of terminated 0.781
+Validation on awards active in April-May 2025 (n=43095; terminated among them 1611 of 1611):
+  dei                termination rate flagged 0.1434 vs unflagged 0.0130; OR 12.7; Fisher p 0.0e+00; flagged share of terminated 0.718
+  misinfo            termination rate flagged 0.4631 vs unflagged 0.0359; OR 23.2; Fisher p 1.4e-57; flagged share of terminated 0.043
+  env_justice        termination rate flagged 0.3448 vs unflagged 0.0366; OR 13.9; Fisher p 7.1e-28; flagged share of terminated 0.025
+  climate            termination rate flagged 0.0255 vs unflagged 0.0384; OR 0.7; Fisher p 6.1e-05; flagged share of terminated 0.055
+  priority_sensitive termination rate flagged 0.1487 vs unflagged 0.0110; OR 15.7; Fisher p 0.0e+00; flagged share of terminated 0.762
 
 Terminated awards by directorate:
 dirAbbr
-EDU     647
-SBE     237
-CISE    103
-MPS      92
-ENG      89
-GEO      72
-BIO      62
-TIP      40
-OD        8
+EDU     780
+SBE     282
+CISE    114
+ENG     109
+MPS     107
+GEO      87
+BIO      72
+TIP      51
+OD        9
 
 Topics (top terms, n awards, share priority-sensitive):
  topic                                                                                                      top_terms  n_awards  share_priority_sensitive
-     0 algorithms, problems, methods, statistical, optimization, analysis, computational, models, inference, probl...      1025                     0.038
-     1 stem learning, learning, stem, informal, environments, children, informal stem, youth, engagement, experien...      1862                     0.345
-     2     climate, ice, sea, change, ocean, climate change, changes, variability, past, arctic, antarctic, ice sheet      3817                     0.076
-     3 geometry, theory, algebraic, geometric, spaces, mathematics, algebraic geometry, topology, algebra, objects...      2978                     0.025
-     4 materials, properties, material, mechanical, polymer, manufacturing, polymers, structures, structural, summ...      4580                     0.182
-     5 conference, travel, held, workshop, researchers, meeting, international, participants, attend, support, sym...      6493                     0.244
-     6      cell, cells, proteins, protein, cellular, molecular, biology, gene, biological, function, dna, expression      6505                     0.164
-     7 sbir, sbir phase, phase, phase project, small business, business innovation, business, innovation research,...      4366                     0.017
-     8   health, disease, patients, patient, treatment, care, clinical, medical, diseases, healthcare, covid-, cancer      2382                     0.097
-     9 industry, workforce, technicians, college, manufacturing, skills, education, advanced, community college, c...       987                     0.255
-    10 low-income, scholarships, financial need, demonstrated financial, graduation, low-income students, financia...       974                     0.441
-    11 stars, universe, galaxies, gravitational, galaxy, star, black, astrophysics, black holes, dark, astronomy, ...      2632                     0.128
-    12 chemistry, chemical, reactions, professor, catalysts, synthesis, molecules, division, catalysis, reaction, ...      4571                     0.156
-    13 reu, reu site, site, undergraduates, experience, projects, research experience, summer, research experience...      2921                     0.383
-    14 brain, neural, neuroscience, neurons, cognitive, activity, behavioral, behavior, memory, visual, neuronal, ...      1546                     0.105
-    15 devices, optical, device, light, semiconductor, electronic, photonic, sensing, electronics, applications, f...      1925                     0.168
-    16        seismic, mantle, earth, earthquakes, subduction, earthquake, plate, crust, fault, tectonic, zone, rocks      3311                     0.094
-    17 noyce, teachers, teacher, high-need, stem teachers, districts, school districts, high-need school, school, ...       852                     0.243
-    18 communities, community, infrastructure, management, workshop, environmental, resilience, challenges, stakeh...      4779                     0.201
-    19 i-corps, i-corps project, technology, commercial, potential i-corps, potential, commercial potential, broad...      2094                     0.023
-    20 student learning, program supports, student, learning, iuse, courses, stem education, engaged student, effe...      2194                     0.271
-    21 computing, software, hardware, performance, computer, cloud, memory, programming, code, applications, paral...      5748                     0.106
-    22 flow, dynamics, simulations, models, modeling, fluid, flows, numerical, model, experiments, simulation, exp...      2979                     0.097
-    23 quantum, physics, matter, quantum information, states, atoms, spin, theoretical, magnetic, electrons, atomi...      4538                     0.103
-    24 teachers, drk-, prek-, mathematics, teacher, teaching, school, learning, students teachers, research develo...      2295                     0.237
-    25 stem, faculty, institutions, colleges, underrepresented, participation, education, universities, college, p...      3936                     0.754
-    26     carbon, water, ocean, microbial, organic, marine, soil, cycling, nitrogen, dissolved, nutrient, ecosystems      4357                     0.121
-    27 energy, power, renewable, storage, batteries, grid, efficiency, renewable energy, electric, battery, energy...      4313                     0.147
-    28 equations, differential, differential equations, partial differential, partial, mathematical, nonlinear, pr...      3167                     0.039
-    29 security, privacy, secure, attacks, cybersecurity, cyber, satc, security privacy, vulnerabilities, attack, ...      3819                     0.112
-    30    robots, robot, control, robotic, robotics, autonomous, human, tasks, environments, safety, design, vehicles      3924                     0.118
-    31 social, doctoral, dissertation, doctoral dissertation, political, policy, dissertation research, economic, ...      7467                     0.152
-    32 wireless, networks, network, communication, spectrum, communications, wireless networks, networking, radio,...      4785                     0.126
-    33 learning, machine, machine learning, intelligence, artificial, artificial intelligence, deep, deep learning...      3527                     0.108
-    34 weather, solar, observations, space, atmospheric, plasma, space weather, atmosphere, wind, magnetic, waves,...      4041                     0.059
-    35 vessel, oceanographic, shared-use, shared-use instrumentation, instrumentation, nsf-funded, review, proposa...       331                     0.042
-    36 language, languages, linguistic, speech, speakers, words, english, natural language, spoken, linguistics, w...      2964                     0.131
-    37 species, evolutionary, genetic, plant, evolution, biodiversity, ecological, diversity, plants, traits, vari...      9970                     0.144
-    38 instrument, mri, acquisition, instrumentation, spectrometer, research instrumentation, mri acquisition, ima...      2904                     0.170
-    39 university, state, state university, center, collaboration, north, california, carolina, institute, texas, ...      4379                     0.261
+     0 algorithms, learning, machine, machine learning, methods, statistical, models, problems, optimization, infe...      1369                     0.053
+     1 stem, faculty, underrepresented, institutions, colleges, participation, education, minority, universities, ...      4841                     0.707
+     2     climate, ice, change, sea, climate change, changes, ocean, variability, past, arctic, antarctic, ice sheet      5567                     0.067
+     3 materials, properties, material, mechanical, polymer, devices, manufacturing, applications, structures, pol...      5284                     0.176
+     4 geometry, theory, algebraic, geometric, spaces, mathematics, algebraic geometry, topology, algebra, objects...      4797                     0.027
+     5 conference, travel, held, workshop, researchers, meeting, international, participants, attend, support, sym...      7455                     0.232
+     6      cell, cells, proteins, protein, cellular, molecular, biology, biological, gene, function, dna, expression      8954                     0.152
+     7 sbir, sbir phase, phase, phase project, small business, business innovation, innovation research, business,...      5602                     0.016
+     8 social, doctoral, dissertation, doctoral dissertation, political, policy, dissertation research, economic, ...      9075                     0.137
+     9 stars, galaxies, gravitational, star, galaxy, universe, black, black holes, holes, astronomy, stellar, obse...      2968                     0.099
+    10 learning, stem learning, stem, informal, environments, engagement, youth, children, experiences, informal s...      1501                     0.319
+    11 chemistry, chemical, reactions, professor, catalysts, synthesis, molecules, division, reaction, catalysis, ...      5768                     0.144
+    12 species, evolutionary, genetic, plant, evolution, plants, ecological, traits, diversity, variation, genes, ...      5632                     0.124
+    13 reu, reu site, site, undergraduates, experience, summer, research experience, projects, research experience...      3668                     0.348
+    14  seismic, mantle, earth, subduction, earthquakes, plate, earthquake, crust, tectonic, fault, zone, deformation      3847                     0.080
+    15 wireless, networks, network, communication, spectrum, communications, devices, radio, wireless networks, mo...      2887                     0.136
+    16 communities, community, infrastructure, management, environmental, workshop, challenges, resilience, sustai...      5668                     0.165
+    17     carbon, water, ocean, marine, microbial, organic, cycling, soil, nitrogen, dissolved, nutrient, ecosystems      4058                     0.109
+    18 teachers, noyce, teacher, high-need, stem teachers, districts, school districts, school, high-need school, ...      1219                     0.228
+    19   health, disease, patients, patient, treatment, care, clinical, medical, diseases, healthcare, covid-, cancer      3484                     0.100
+    20 learning, student learning, student, program supports, courses, stem education, iuse, education, effectiven...      3041                     0.229
+    21 language, languages, linguistic, speech, speakers, english, words, spoken, natural language, linguistics, w...      2505                     0.121
+    22 models, modeling, flow, dynamics, simulations, computational, fluid, numerical, model, simulation, flows, e...      5301                     0.096
+    23 quantum, physics, quantum information, states, optical, spin, atoms, electrons, magnetic, matter, light, qu...      4763                     0.096
+    24 teachers, drk-, prek-, mathematics, teaching, teacher, research development, students teachers, learning, s...      2261                     0.193
+    25 instrument, mri, acquisition, instrumentation, spectrometer, research instrumentation, mri acquisition, ima...      2569                     0.149
+    26 low-income, scholarships, financial need, graduation, demonstrated financial, financial, low-income student...      1132                     0.380
+    27 energy, power, renewable, storage, efficiency, solar, grid, electric, renewable energy, batteries, battery,...      5833                     0.142
+    28 equations, differential, differential equations, partial differential, partial, problems, mathematical, non...      4392                     0.038
+    29 vessel, oceanographic, shared-use, shared-use instrumentation, instrumentation, nsf-funded, review, oceanog...       421                     0.048
+    30 industry, college, workforce, technicians, education, skills, manufacturing, community college, advanced, c...      4276                     0.238
+    31    robots, robot, control, robotic, robotics, autonomous, human, tasks, environments, design, safety, vehicles      5466                     0.110
+    32 physics, particle, matter, particles, dark, dark matter, particle physics, standard model, experiment, univ...      3447                     0.096
+    33 collections, specimens, digitization, biodiversity, specimen, museum, collection, history, natural history,...      2473                     0.101
+    34 i-corps, i-corps project, technology, commercial, potential i-corps, commercial potential, impact commercia...      3314                     0.032
+    35 brain, neural, neuroscience, neurons, cognitive, activity, behavioral, behavior, memory, visual, neuronal, ...      5626                     0.114
+    36 software, computing, hardware, performance, computer, programming, cloud, memory, applications, code, paral...      8951                     0.095
+    37 security, privacy, secure, attacks, cybersecurity, cyber, satc, security privacy, vulnerabilities, users, a...      5400                     0.106
+    38 university, state, state university, center, collaboration, north, california, carolina, texas, institute, ...      5275                     0.215
+    39 weather, observations, atmospheric, solar, space, wind, atmosphere, waves, plasma, space weather, magnetic,...      6457                     0.057
